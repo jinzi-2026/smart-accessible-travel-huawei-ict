@@ -1,0 +1,313 @@
+/* ==========================================================================
+ * Black-Gold Mechanical Horology & Aerospace Edition ([data-visual-edition="mech"])
+ * Scoped 100% under html[data-visual-edition="mech"] so the preserved
+ * Pure Native Edition ([data-visual-edition="native"]) stays untouched.
+ * ========================================================================== */
+
+html[data-visual-edition="mech"] {
+  --bg-canvas: #090b0f;
+  --bg-canvas-rgb: 9 11 15;
+  --bg-surface: #12151c;
+  --bg-surface-rgb: 18 21 28;
+  --bg-subtle: #191d26;
+  --bg-tint: rgba(214, 178, 108, 0.13);
+  --bg-tint-hover: rgba(214, 178, 108, 0.22);
+  --bg-warm-tint: rgba(224, 168, 76, 0.14);
+
+  /* Brushed Champagne Gold & Engraved Ivory Ink */
+  --obsidian: #090b0f;
+  --obsidian-soft: #171b24;
+  --brand: #d6b26c;
+  --brand-deep: #f4efe4;
+  --brand-mid: #ecd092;
+  --brand-soft: rgba(214, 178, 108, 0.14);
+
+  /* Emergency Crimson (Machined Warning Detent) */
+  --signal: #e35d4e;
+  --signal-deep: #f79286;
+  --signal-bright: #ef6f61;
+  --signal-soft: rgba(227, 93, 78, 0.16);
+  --signal-line: rgba(227, 93, 78, 0.42);
+
+  /* Status Semantics on Obsidian */
+  --warm: #e0a84c;
+  --warm-deep: #f2cb85;
+  --warm-soft: rgba(224, 168, 76, 0.14);
+  --warm-line: rgba(224, 168, 76, 0.36);
+  --ok: #3ec98c;
+  --ok-soft: rgba(62, 201, 140, 0.14);
+  --danger: #e35d4e;
+  --danger-soft: rgba(227, 93, 78, 0.16);
+  --danger-line: rgba(227, 93, 78, 0.42);
+
+  /* High-Contrast Engraved Ivory & Titanium Ink */
+  --ink-primary: #f4efe4;
+  --ink-secondary: #a5aab5;
+  --ink-tertiary: #767d8b;
+
+  /* Precision Brass Hairlines */
+  --line-hair: rgba(214, 178, 108, 0.12);
+  --line-soft: rgba(214, 178, 108, 0.22);
+  --line-control: rgba(214, 178, 108, 0.36);
+  --line-strong: rgba(240, 213, 155, 0.62);
+
+  /* Deep Machined Elevation */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-keycap: inset 0 1px 0 rgba(255, 240, 204, 0.08), 0 2px 6px rgba(0, 0, 0, 0.45);
+  --shadow-card: inset 0 1px 0 rgba(255, 240, 204, 0.06), 0 10px 26px -14px rgba(0, 0, 0, 0.72);
+  --shadow-elevated: inset 0 1px 0 rgba(255, 240, 204, 0.09), 0 18px 42px -12px rgba(0, 0, 0, 0.85);
+  --shadow-frame: 0 28px 80px -16px rgba(0, 0, 0, 0.88), 0 0 0 1px rgba(214, 178, 108, 0.28);
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --focus-ring: #f0d59b;
+  --campus-paper: 9 11 15;
+  --campus-card: #12151c;
+
+  color-scheme: dark;
+  background-color: #050608;
+}
+
+html[data-visual-edition="mech"] body {
+  background-color: #050608;
+  color: var(--ink-primary);
+}
+
+/* Precision Aerospace Grid Backdrop on Desktop */
+html[data-visual-edition="mech"] .scenery-scene {
+  background-color: #050608;
+  background-image:
+    radial-gradient(ellipse 68% 58% at 50% 24%, rgba(214, 178, 108, 0.12), transparent 68%),
+    linear-gradient(rgba(214, 178, 108, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(214, 178, 108, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 36px 36px, 36px 36px;
+}
+html[data-visual-edition="mech"] .scenery-scene img {
+  opacity: 0.07;
+  filter: grayscale(1) sepia(0.35) contrast(1.25) blur(18px);
+}
+html[data-visual-edition="mech"] .scenery-scene::after {
+  background: radial-gradient(circle at 50% 25%, rgba(9, 11, 15, 0.42), rgba(5, 6, 8, 0.90) 76%);
+}
+
+/* Machined Chassis Frame */
+html[data-visual-edition="mech"] .app-shell .app-frame,
+html[data-visual-edition="mech"] .app-shell.fit-wide-shell .app-frame {
+  background: #090b0f;
+  border: 1px solid rgba(214, 178, 108, 0.28);
+  box-shadow: var(--shadow-frame);
+}
+
+/* Dark Ink on Brushed Champagne-Gold Primary Actions (9.8:1 AAA Contrast) */
+html[data-visual-edition="mech"] .button-primary,
+html[data-visual-edition="mech"] .fit-pose-switch,
+html[data-visual-edition="mech"] .travel-task-result .button-primary,
+html[data-visual-edition="mech"] .travel-query .travel-live-preview .button-primary,
+html[data-visual-edition="mech"] .feature-header nav [aria-current],
+html[data-visual-edition="mech"] .support-module-chips button[aria-pressed=true],
+html[data-visual-edition="mech"] .learning-center button[aria-pressed=true],
+html[data-visual-edition="mech"] .learning-center button[aria-current],
+html[data-visual-edition="mech"] .mini-button:not(.muted),
+html[data-visual-edition="mech"] .next-list li span,
+html[data-visual-edition="mech"] .travel-step > span,
+html[data-visual-edition="mech"] .selection-mark,
+html[data-visual-edition="mech"] .checklist-item.checked .checkbox-visual,
+html[data-visual-edition="mech"] .chat-bubble.user > div,
+html[data-visual-edition="mech"] .mic-button,
+html[data-visual-edition="mech"] .assistant-orb,
+html[data-visual-edition="mech"] .profile-avatar,
+html[data-visual-edition="mech"] .daily-actions button:first-child,
+html[data-visual-edition="mech"] .fit-inline-actions button:first-child,
+html[data-visual-edition="mech"] .insight-navigation button[aria-current="step"],
+html[data-visual-edition="mech"] .source-filters button[aria-pressed="true"],
+html[data-visual-edition="mech"] .image-input input::file-selector-button,
+html[data-visual-edition="mech"] .daily-current-step,
+html[data-visual-edition="mech"] .daily-current-step p {
+  color: #090b0f !important;
+  background: linear-gradient(180deg, #e7c988 0%, #c89f53 100%) !important;
+  border-color: #ebd096 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 250, 232, 0.55), 0 4px 14px -6px rgba(214, 178, 108, 0.55) !important;
+}
+html[data-visual-edition="mech"] .daily-current-step span {
+  color: rgba(9, 11, 15, 0.78) !important;
+}
+html[data-visual-edition="mech"] .button-primary:hover:not(:disabled),
+html[data-visual-edition="mech"] .fit-pose-switch:hover:not(:disabled),
+html[data-visual-edition="mech"] .travel-task-result .button-primary:hover:not(:disabled),
+html[data-visual-edition="mech"] .travel-query .travel-live-preview .button-primary:hover:not(:disabled) {
+  background: linear-gradient(180deg, #f2d9a0 0%, #d4ac5f 100%) !important;
+}
+
+/* Machined Gold-Framed AppMark */
+html[data-visual-edition="mech"] .app-mark {
+  background: linear-gradient(155deg, #1b1f29 0%, #0d0f14 100%);
+  border: 1px solid rgba(214, 178, 108, 0.52);
+  color: #ebd092;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 204, 0.16);
+}
+
+/* Feature Header & Bottom Navigation Bar (Obsidian & Brass Detents) */
+html[data-visual-edition="mech"] .app-shell .feature-header {
+  background: rgba(13, 15, 20, 0.96);
+  border-bottom: 1px solid rgba(214, 178, 108, 0.22);
+}
+html[data-visual-edition="mech"] .feature-header nav button:hover {
+  background: rgba(214, 178, 108, 0.12);
+  color: #f4efe4;
+}
+
+html[data-visual-edition="mech"] .support-bottom-nav {
+  background: rgba(11, 13, 18, 0.96);
+  border-top: 1px solid rgba(214, 178, 108, 0.24);
+  box-shadow: 0 -10px 28px -12px rgba(0, 0, 0, 0.85);
+}
+html[data-visual-edition="mech"] .support-bottom-nav button {
+  color: #8b91a0;
+}
+html[data-visual-edition="mech"] .support-bottom-nav button:hover {
+  color: #e6c889;
+}
+html[data-visual-edition="mech"] .support-bottom-nav button[aria-current] {
+  color: #f0d59b;
+}
+html[data-visual-edition="mech"] .support-bottom-nav button[aria-current]::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 26%;
+  right: 26%;
+  height: 2px;
+  border-radius: 2px;
+  background: #e6c889;
+}
+
+/* Modals, Switches & Help Signboard */
+html[data-visual-edition="mech"] .modal-backdrop {
+  background: rgba(4, 5, 8, 0.72);
+}
+html[data-visual-edition="mech"] .modal,
+html[data-visual-edition="mech"] .modal .modal-header {
+  background-color: #12151c;
+  border-color: rgba(214, 178, 108, 0.28);
+}
+html[data-visual-edition="mech"] .modal .switch-line input[type="checkbox"] {
+  background: #272c38;
+  border: 1px solid rgba(214, 178, 108, 0.22);
+}
+html[data-visual-edition="mech"] .modal .switch-line input[type="checkbox"]::after {
+  background: #e8e3d8;
+}
+html[data-visual-edition="mech"] .modal .switch-line input[type="checkbox"]:checked {
+  background: #d6b26c;
+  border-color: #f0d59b;
+}
+html[data-visual-edition="mech"] .modal .switch-line input[type="checkbox"]:checked::after {
+  background: #090b0f;
+}
+
+html[data-visual-edition="mech"] .help-display {
+  background: #06070a;
+  border: 2px solid #d6b26c;
+  color: #fffaf0;
+  box-shadow: inset 0 0 0 1px rgba(240, 213, 155, 0.16);
+}
+html[data-visual-edition="mech"] .help-display::before {
+  color: #d6b26c;
+  letter-spacing: 0.04em;
+}
+
+/* Dark Hover Fixes Across Sub-pages */
+html[data-visual-edition="mech"] .support-tool-list > button:hover,
+html[data-visual-edition="mech"] .living-scene-grid button:hover,
+html[data-visual-edition="mech"] .support-hub .text-action:hover,
+html[data-visual-edition="mech"] .daily-tool-menu button:hover,
+html[data-visual-edition="mech"] .task-menu button:hover,
+html[data-visual-edition="mech"] .profile-menu button:hover,
+html[data-visual-edition="mech"] .task-link:hover,
+html[data-visual-edition="mech"] .workbench-about-link:hover {
+  background: #191d27;
+}
+html[data-visual-edition="mech"] .support-tool-icon,
+html[data-visual-edition="mech"] .living-scene-grid button > .living-option-icon,
+html[data-visual-edition="mech"] .living-entry-list button > .living-option-icon {
+  background: #1a1e28;
+  color: #d6b26c;
+  border: 1px solid rgba(214, 178, 108, 0.22);
+}
+html[data-visual-edition="mech"] .living-scene-grid button > .living-option-icon[data-tone=warm],
+html[data-visual-edition="mech"] .living-entry-list button > .living-option-icon[data-tone=warm] {
+  background: rgba(227, 93, 78, 0.14);
+  color: #ef7467;
+  border-color: rgba(227, 93, 78, 0.34);
+}
+html[data-visual-edition="mech"] .support-tabs button[aria-pressed=true],
+html[data-visual-edition="mech"] .fitting-workspace .fit-inspector-tabs button[aria-pressed=true] {
+  background: #232836;
+  color: #f0d59b;
+  border: 1px solid rgba(214, 178, 108, 0.32);
+  box-shadow: none;
+}
+
+/* 3D Fitting Stage Machined Frame & Floating Labels */
+html[data-visual-edition="mech"] .fit-stage {
+  border: 1px solid rgba(214, 178, 108, 0.36);
+  background: #181c24;
+}
+html[data-visual-edition="mech"] .fit-topline {
+  background: #12151c;
+  border-color: rgba(214, 178, 108, 0.22);
+}
+html[data-visual-edition="mech"] .fit-stage-label,
+html[data-visual-edition="mech"] .fit-stage-footnote {
+  background: rgba(11, 13, 18, 0.88);
+  border-color: rgba(214, 178, 108, 0.34);
+  color: #f4efe4;
+}
+html[data-visual-edition="mech"] .fit-stage-label strong { color: #f0d59b; }
+html[data-visual-edition="mech"] .fit-stage-label span { color: #c7cbd4; }
+html[data-visual-edition="mech"] .fit-dimension-label {
+  background: #d6b26c;
+  color: #090b0f;
+}
+
+/* Travel Cards & Disclaimers */
+html[data-visual-edition="mech"] .travel-card.good {
+  background: rgba(62, 201, 140, 0.10);
+  border-color: rgba(62, 201, 140, 0.34);
+}
+html[data-visual-edition="mech"] .travel-card.warn,
+html[data-visual-edition="mech"] .conflict-card {
+  background: rgba(224, 168, 76, 0.10);
+  border-color: rgba(224, 168, 76, 0.36);
+}
+html[data-visual-edition="mech"] .result-disclaimer {
+  background: rgba(14, 17, 23, 0.96);
+  border-color: rgba(214, 178, 108, 0.30);
+  color: #c5cad4;
+}
+html[data-visual-edition="mech"] .source-text mark {
+  background: rgba(214, 178, 108, 0.34);
+  color: #fffaf0;
+}
+
+/* Elder Mode AAA High-Contrast Obsidian-Gold */
+html[data-visual-edition="mech"] .elder-mode {
+  --bg-canvas: #050608;
+  --bg-surface: #0f1117;
+  --bg-subtle: #181c26;
+  --ink-primary: #ffffff;
+  --ink-secondary: #e2dfd8;
+  --line-hair: rgba(240, 213, 155, 0.28);
+  --line-soft: rgba(240, 213, 155, 0.46);
+  --line-control: rgba(240, 213, 155, 0.68);
+}
+
+@media (max-width: 520px) {
+  html[data-visual-edition="mech"],
+  html[data-visual-edition="mech"] body {
+    background-color: #090b0f;
+  }
+}

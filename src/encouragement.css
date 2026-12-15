@@ -1,0 +1,78 @@
+/* Calm understated note strip (zero gradient, flat white surface, clean clipped accent) */
+.encouragement {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 2px 0;
+  padding: 13px 15px 9px 18px;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  color: var(--ink-primary);
+  background: var(--bg-surface);
+  box-shadow: none;
+}
+.encouragement::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--brand);
+}
+
+.encouragement .encouragement-leaf {
+  flex: 0 0 22px;
+  margin-top: 2px;
+  color: var(--brand);
+}
+
+.encouragement-content { flex: 1; min-width: 0; }
+.encouragement-content p {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--brand-deep);
+  line-height: 1.68;
+  overflow-wrap: anywhere;
+}
+.encouragement-content p[hidden] { display: none; }
+.encouragement-actions { display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 2px; }
+
+.encouragement .encouragement-actions button {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 6px;
+  box-shadow: none;
+  color: var(--ink-secondary);
+  background: transparent;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: rgba(71, 85, 105, 0.35);
+  text-underline-offset: 4px;
+}
+
+.encouragement .encouragement-actions button:hover {
+  color: var(--brand);
+  text-decoration-color: var(--brand);
+  background: transparent;
+}
+.encouragement .encouragement-actions button:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.encouragement-collapsed { align-items: center; padding-block: 4px; background: transparent; border-color: transparent; box-shadow: none; }
+.encouragement-collapsed .encouragement-leaf { width: 18px; height: 18px; flex-basis: 18px; margin: 0; }
+
+.large-text .encouragement-content p,
+.large-text .encouragement .encouragement-actions button { font-size: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .encouragement,
+  .encouragement * { animation: none; transition: none; }
+}
+
+.page-encouragement { margin: 0 20px 110px; }
+.page-encouragement:empty { display: none; }

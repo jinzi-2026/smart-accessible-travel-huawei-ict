@@ -1,0 +1,875 @@
+/* ==========================================================================
+ * Monolithic Full-Viewport Black-Gold 3D Mechanical Astrolabe Instrument
+ * ONE giant 3D instrument fills the entire screen; zero stacked card boxes;
+ * Constellation blooms directly inside the instrument dial; seamless iris transitions.
+ * ========================================================================== */
+
+.screen.mech-monolith {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100dvh - 48px);
+  padding: 0 14px 76px;
+  color: var(--ink-primary);
+  background: radial-gradient(circle at 50% 46%, #141822 0%, #090b0f 62%, #050608 100%);
+  overflow: hidden;
+}
+
+@media (max-width: 520px) {
+  .screen.mech-monolith {
+    min-height: calc(100dvh - 54px);
+    padding: 0 12px 68px;
+  }
+}
+
+/* 风景底图 */
+.mech-ambient-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.34;
+  mask-image: radial-gradient(ellipse 85% 68% at 50% 42%, #000 0%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 68% at 50% 42%, #000 0%, transparent 78%);
+}
+.mech-ambient-backdrop .home-cover {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  background: transparent;
+}
+.mech-ambient-backdrop .home-cover-scene img {
+  filter: saturate(.72) brightness(.75);
+}
+.mech-ambient-backdrop .home-cover-scene::before {
+  display: none;
+}
+
+/* ================= 悬浮极简顶栏 ================= */
+.mech-hud-top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 2px 6px;
+}
+
+.mech-hud-title {
+  display: grid;
+  min-width: 0;
+}
+.mech-hud-title h1 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f4efe4;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+}
+.mech-hud-title span {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #d6b26c;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+.mech-hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+}
+
+.mech-hud-btn {
+  min-height: 32px !important;
+  min-width: auto !important;
+  padding: 3px 9px;
+  border-radius: 7px;
+  border: 1px solid rgba(214, 178, 108, 0.28);
+  background: rgba(15, 18, 25, 0.78);
+  color: #e9e4d9;
+  font-size: 0.75rem;
+  font-weight: 600;
+  box-shadow: none;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) var(--ease-tactile), border-color var(--dur-fast) var(--ease-tactile);
+}
+.mech-hud-btn:hover {
+  background: #1d222e;
+  border-color: rgba(240, 213, 155, 0.56);
+}
+.mech-hud-btn.is-gold {
+  color: #f0d59b;
+  border-color: rgba(214, 178, 108, 0.44);
+  background: rgba(214, 178, 108, 0.11);
+}
+.mech-hud-btn.is-urgent {
+  color: #ff9c92;
+  border-color: rgba(227, 93, 78, 0.48);
+  background: rgba(227, 93, 78, 0.12);
+}
+
+/* ================= 唯一主体：全景大仪表舞台 ================= */
+.mech-hero-stage {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 0 6px;
+}
+
+.mech-stage-caption {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 2px 0;
+}
+
+.mech-stage-kicker {
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: #d6b26c;
+  letter-spacing: 0.05em;
+}
+
+.mech-return-pill {
+  min-height: 34px !important;
+  min-width: auto !important;
+  padding: 4px 11px 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(240, 213, 155, 0.46);
+  background: rgba(214, 178, 108, 0.14);
+  color: #f4dca5;
+  font-size: 0.78rem;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: none;
+}
+.mech-return-pill:hover {
+  background: rgba(214, 178, 108, 0.24);
+}
+
+.mech-stage-step {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.mech-deg-badge {
+  min-width: 48px;
+  text-align: center;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background: rgba(9, 11, 15, 0.85);
+  border: 1px solid rgba(214, 178, 108, 0.24);
+  color: #f0d59b;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.mech-step-btn {
+  width: 34px;
+  min-width: 34px !important;
+  height: 34px;
+  min-height: 34px !important;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid rgba(214, 178, 108, 0.28);
+  background: rgba(18, 21, 28, 0.86);
+  color: #f0d59b;
+  font-size: 1.2rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  box-shadow: none;
+}
+.mech-step-btn:hover {
+  background: rgba(214, 178, 108, 0.16);
+  border-color: #f0d59b;
+}
+
+/* ================= 巨幅 3D 机械仪盘容器 ================= */
+.mech-orb-chamber {
+  flex: 1;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  perspective: 980px;
+  perspective-origin: 50% 48%;
+  user-select: none;
+  touch-action: pan-y;
+  cursor: grab;
+  padding: 10px 0;
+}
+.mech-orb-chamber.is-scrubbing { cursor: grabbing; }
+.mech-orb-chamber.is-scrubbing .mech-orb-needle,
+.mech-orb-chamber.is-scrubbing .mech-orb-needle-shadow,
+.mech-orb-chamber.is-scrubbing .mech-orb-beam,
+.mech-orb-chamber.is-scrubbing .mech-orb-gear-outer,
+.mech-orb-chamber.is-scrubbing .mech-orb-gear-inner {
+  transition: none;
+}
+
+.mech-orb-3d {
+  position: relative;
+  width: min(352px, calc(100vw - 36px));
+  height: min(352px, calc(100vw - 36px));
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt-x, 16deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mech-orb-3d.is-constellation {
+  width: min(364px, calc(100vw - 28px));
+  height: min(364px, calc(100vw - 28px));
+}
+
+/* Z=-26px 精铣钛黑表壳与香槟金倒角环 */
+.mech-orb-chassis {
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  transform: translateZ(-26px);
+  background: linear-gradient(180deg, #433722 0%, #1d1a14 48%, #07080b 100%);
+  border: 2px solid rgba(240, 213, 155, 0.48);
+  box-shadow:
+    0 32px 58px -12px rgba(0, 0, 0, 0.96),
+    0 0 42px -12px rgba(214, 178, 108, 0.24),
+    inset 0 2px 6px rgba(255, 242, 206, 0.30);
+}
+
+/* Z=-16px 外圈 36 齿大黄铜齿轮 */
+.mech-orb-gear-outer {
+  position: absolute;
+  inset: -12px;
+  width: calc(100% + 24px);
+  height: calc(100% + 24px);
+  pointer-events: none;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Z=-8px 内圈 18 齿同步副齿轮 */
+.mech-orb-gear-inner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Z=-4px 太阳纹机雕盘面 */
+.mech-orb-face {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  transform: translateZ(-4px);
+  background:
+    repeating-radial-gradient(circle at 50% 50%, rgba(214, 178, 108, 0.032) 0px, rgba(214, 178, 108, 0.032) 1px, transparent 1px, transparent 5px),
+    radial-gradient(circle at 46% 32%, #1d222e 0%, #0d1017 68%, #06070a 100%);
+  border: 1.5px solid rgba(214, 178, 108, 0.36);
+  box-shadow: inset 0 10px 26px rgba(0, 0, 0, 0.88);
+  overflow: hidden;
+}
+
+.mech-orb-beam {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from -32deg,
+    transparent 0deg,
+    rgba(214, 178, 108, 0.05) 12deg,
+    rgba(240, 213, 155, 0.24) 32deg,
+    rgba(214, 178, 108, 0.05) 52deg,
+    transparent 64deg,
+    transparent 360deg
+  );
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms ease;
+}
+.mech-orb-3d.is-constellation .mech-orb-beam {
+  opacity: 0.22;
+}
+
+.mech-orb-ticks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: translateZ(2px);
+  pointer-events: none;
+}
+
+/* ================= 图层 A：主星盘模式（6 枚带名星区 + 立体剑形指针 + 中心陀飞轮） ================= */
+.mech-dial-layer {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: opacity 320ms ease, transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mech-orb-3d.is-constellation .mech-dial-layer {
+  opacity: 0;
+  transform: scale(0.76) rotateZ(-18deg);
+  pointer-events: none;
+}
+
+.mech-orb-needle-shadow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 154px;
+  margin-left: -8px;
+  margin-top: -102px;
+  transform-origin: 50% 102px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.42) 65%, transparent 100%);
+  clip-path: polygon(50% 0%, 100% 66%, 50% 100%, 0% 66%);
+  filter: blur(4px);
+  pointer-events: none;
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mech-orb-needle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 56px;
+  height: 256px;
+  margin-left: -28px;
+  margin-top: -128px;
+  transform-origin: 28px 128px;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.72));
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mech-orb-sectors {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(14px);
+  transform-style: preserve-3d;
+}
+
+.mech-orb-sector {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 64px !important;
+  min-height: 48px !important;
+  padding: 5px 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 178, 108, 0.34);
+  background: rgba(13, 16, 23, 0.90);
+  color: #cfd4de;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.68);
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+.mech-orb-sector:hover {
+  border-color: rgba(240, 213, 155, 0.72);
+  color: #fff8e7;
+}
+.mech-orb-num {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: #d6b26c;
+  line-height: 1.1;
+}
+.mech-orb-name {
+  font-size: 0.76rem;
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.mech-orb-sector.active {
+  background: linear-gradient(160deg, #f3dca4 0%, #c49848 100%);
+  border-color: #fff4d4;
+  color: #090b0f;
+  box-shadow: 0 0 22px rgba(240, 213, 155, 0.48), 0 8px 18px rgba(0, 0, 0, 0.65);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+.mech-orb-sector.active .mech-orb-num {
+  color: rgba(9, 11, 15, 0.72);
+}
+
+/* 中央陀飞轮核心按钮 */
+.mech-orb-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 112px;
+  height: 112px;
+  min-width: 112px !important;
+  min-height: 112px !important;
+  margin-left: -56px;
+  margin-top: -56px;
+  padding: 6px;
+  border-radius: 50%;
+  transform: translateZ(26px);
+  border: 2px solid #e6c889;
+  background: radial-gradient(circle at 38% 30%, #272d3b 0%, #10131a 68%, #07080c 100%);
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.85),
+    0 0 24px rgba(214, 178, 108, 0.24),
+    inset 0 0 0 3px rgba(214, 178, 108, 0.16);
+  color: #f4efe4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+  transition: transform 180ms var(--ease-tactile), box-shadow 180ms ease;
+}
+.mech-orb-core:hover {
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.9),
+    0 0 32px rgba(240, 213, 155, 0.42),
+    inset 0 0 0 3px rgba(240, 213, 155, 0.34);
+}
+.mech-core-idx {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #d6b26c;
+  letter-spacing: 0.12em;
+}
+.mech-orb-core strong {
+  font-size: 0.88rem;
+  font-weight: 750;
+  color: #fff8e7;
+  line-height: 1.2;
+}
+.mech-orb-core small {
+  font-size: 0.66rem;
+  color: #e6c889;
+  line-height: 1.2;
+}
+
+/* ================= 图层 B：盘内原生星座展开态 ================= */
+.mech-constellation-layer {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(20px);
+  transform-style: preserve-3d;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 280ms ease;
+}
+.mech-orb-3d.is-constellation .mech-constellation-layer {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mech-orb-constellation-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.mech-orb-edge {
+  stroke: rgba(240, 213, 155, 0.62);
+  stroke-width: 0.62;
+  stroke-linecap: round;
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: mech-orb-edge-draw 460ms cubic-bezier(0.22, 1, 0.36, 1) var(--edge-delay, 0ms) forwards;
+}
+@keyframes mech-orb-edge-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* 外圈 6 枚微缩星区切点 */
+.mech-perimeter-dots {
+  position: absolute;
+  inset: 0;
+}
+.mech-peri-dot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  min-width: 24px !important;
+  min-height: 24px !important;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(214, 178, 108, 0.36);
+  background: #10131a;
+  color: #a5aab5;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+.mech-peri-dot.active {
+  background: #e6c889;
+  border-color: #fff3d1;
+  color: #090b0f;
+  box-shadow: 0 0 12px rgba(240, 213, 155, 0.56);
+}
+
+/* 盘内星位按钮（由表盘中心向星座坐标绽放） */
+.mech-orb-star {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 56px !important;
+  min-height: 56px !important;
+  padding: 2px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  z-index: 3;
+}
+.mech-orb-3d.is-constellation .mech-orb-star {
+  animation: mech-orb-star-bloom 440ms cubic-bezier(0.22, 1, 0.36, 1) var(--star-delay, 0ms) both;
+}
+@keyframes mech-orb-star-bloom {
+  0% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--from-x, 0%)), calc(-50% + var(--from-y, 0%))) scale(0.28);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.mech-orb-star-shell {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.mech-orb-star-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px dashed rgba(214, 178, 108, 0.38);
+  pointer-events: none;
+  transition: transform 240ms var(--ease-tactile), border-color 180ms ease;
+}
+.mech-orb-star.is-primary .mech-orb-star-ring {
+  inset: -5px;
+  border-color: rgba(240, 213, 155, 0.68);
+}
+.mech-orb-star.is-urgent .mech-orb-star-ring {
+  border-color: rgba(227, 93, 78, 0.54);
+}
+.mech-orb-star.is-locked .mech-orb-star-ring,
+.mech-orb-star:hover .mech-orb-star-ring {
+  border-style: solid;
+  border-color: #f4dca5;
+  transform: scale(1.14) rotate(36deg);
+}
+.mech-orb-star.is-urgent.is-locked .mech-orb-star-ring,
+.mech-orb-star.is-urgent:hover .mech-orb-star-ring {
+  border-color: #ff8c80;
+}
+
+.mech-orb-star-core {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(214, 178, 108, 0.62);
+  background: radial-gradient(circle at 35% 30%, #262c3b 0%, #10131c 76%);
+  color: #f0d59b;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.72), 0 0 14px rgba(214, 178, 108, 0.18);
+  transition: transform 160ms var(--ease-tactile), border-color 160ms ease;
+}
+.mech-orb-star.is-primary .mech-orb-star-core {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(155deg, #f3dca4 0%, #c49848 100%);
+  border-color: #fff4d4;
+  color: #090b0f;
+  box-shadow: 0 0 20px rgba(240, 213, 155, 0.48);
+}
+.mech-orb-star.is-urgent .mech-orb-star-core {
+  background: linear-gradient(155deg, #431816 0%, #220d0d 100%);
+  border-color: #e35d4e;
+  color: #ffa69c;
+  box-shadow: 0 0 18px rgba(227, 93, 78, 0.40);
+}
+.mech-orb-star:hover .mech-orb-star-core {
+  transform: scale(1.08);
+  border-color: #fff4d4;
+}
+
+.mech-orb-star-tag {
+  max-width: 96px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(8, 10, 14, 0.90);
+  border: 1px solid rgba(214, 178, 108, 0.28);
+  color: #f4efe4;
+  font-size: 0.72rem;
+  font-weight: 650;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mech-orb-star.is-primary .mech-orb-star-tag {
+  border-color: rgba(240, 213, 155, 0.56);
+  color: #f8e6ba;
+}
+.mech-orb-star.is-urgent .mech-orb-star-tag {
+  border-color: rgba(227, 93, 78, 0.54);
+  color: #ffb4ac;
+}
+
+/* Z=+32px 蓝宝石曲镜微光 */
+.mech-orb-crystal {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  transform: translateZ(32px);
+  pointer-events: none;
+  background: linear-gradient(132deg, rgba(255, 248, 228, 0.13) 0%, rgba(255, 248, 228, 0.025) 34%, transparent 52%);
+}
+
+/* ================= 仪表下方唯一极简悬浮读数线（绝不堆砌分区盒子） ================= */
+.mech-footer-dock {
+  width: 100%;
+  display: grid;
+  gap: 8px;
+}
+
+.mech-hint-line,
+.mech-focus-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 178, 108, 0.22);
+  background: rgba(15, 18, 25, 0.84);
+}
+.mech-hint-line > span {
+  font-size: 0.78rem;
+  color: #aeb4c0;
+  line-height: 1.35;
+}
+.mech-focus-copy {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+.mech-focus-copy strong {
+  font-size: 0.86rem;
+  color: #f0d59b;
+  font-weight: 700;
+}
+.mech-focus-copy span {
+  font-size: 0.74rem;
+  color: #a5aab5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mech-go-btn {
+  flex: none;
+  min-height: 34px !important;
+  min-width: auto !important;
+  padding: 5px 12px;
+  border-radius: 7px;
+  border: 1px solid #f4dea8;
+  background: linear-gradient(180deg, #ebd092 0%, #c59b4e 100%);
+  color: #090b0f;
+  font-size: 0.78rem;
+  font-weight: 750;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  box-shadow: none;
+  white-space: nowrap;
+}
+.mech-go-btn:hover {
+  background: linear-gradient(180deg, #f6e1ae 0%, #d4ac5f 100%);
+}
+
+/* 细线遥测微条 */
+.mech-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px 6px;
+  padding: 2px 0;
+}
+.mech-meta-bar > i {
+  width: 1px;
+  height: 10px;
+  background: rgba(214, 178, 108, 0.24);
+}
+.mech-meta-link {
+  min-height: 30px !important;
+  min-width: auto !important;
+  padding: 2px 6px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  box-shadow: none;
+  color: #8f96a4;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+.mech-meta-link b {
+  color: #e9e4d9;
+  font-variant-numeric: tabular-nums;
+}
+.mech-meta-link:hover { color: #f0d59b; }
+.mech-meta-link.is-gold { color: #d6b26c; }
+
+/* ================= 全部 27 项清单抽屉 ================= */
+.mech-drawer-slider {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  margin: 12px 0 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 178, 108, 0.24);
+  background: #0d1016;
+}
+.mech-drawer-slider > span {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: #c7cbd4;
+}
+.mech-drawer-slider strong { color: #f0d59b; font-family: var(--font-mono); }
+.mech-drawer-slider input[type="range"] {
+  width: 100%;
+  min-height: 30px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  accent-color: #d6b26c;
+}
+
+.mech-drawer-groups {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.mech-drawer-section h3 {
+  margin: 0 0 6px;
+  font-size: 0.84rem;
+  color: #d6b26c;
+  font-weight: 700;
+}
+.mech-drawer-list {
+  display: grid;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 178, 108, 0.20);
+  background: #0d1016;
+  overflow: hidden;
+}
+.mech-drawer-row {
+  width: 100%;
+  min-height: 54px;
+  padding: 10px 12px;
+  border: 0;
+  border-bottom: 1px solid rgba(214, 178, 108, 0.12);
+  border-radius: 0;
+  background: transparent;
+  color: #f4efe4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  box-shadow: none;
+}
+.mech-drawer-row:last-child { border-bottom: 0; }
+.mech-drawer-row:hover { background: #171b25; }
+.mech-drawer-row > svg:first-child { color: #d6b26c; flex: none; }
+.mech-drawer-row > span { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.mech-drawer-row strong { font-size: 0.9rem; font-weight: 650; }
+.mech-drawer-row small { font-size: 0.76rem; color: #9ba1ae; }
+.mech-drawer-row > svg:last-child { color: #757c8b; flex: none; }
+
+/* ================= 320px 窄屏与无障碍适配 ================= */
+@media (max-width: 350px) {
+  .screen.mech-monolith { padding: 0 8px 74px; }
+  .mech-hud-title span { display: none; }
+  .mech-hud-btn { padding: 3px 7px; font-size: 0.72rem; }
+  .mech-orb-3d,
+  .mech-orb-3d.is-constellation {
+    width: 294px;
+    height: 294px;
+  }
+  .mech-orb-sector {
+    min-width: 54px !important;
+    min-height: 42px !important;
+    padding: 3px 6px;
+  }
+  .mech-orb-name { font-size: 0.68rem; }
+  .mech-orb-core {
+    width: 94px;
+    height: 94px;
+    min-width: 94px !important;
+    min-height: 94px !important;
+    margin-left: -47px;
+    margin-top: -47px;
+  }
+  .mech-orb-core strong { font-size: 0.78rem; }
+  .mech-orb-star-tag { max-width: 78px; font-size: 0.66rem; padding: 2px 5px; }
+  .mech-meta-bar { gap: 2px 4px; }
+  .mech-meta-link { padding: 2px 4px; font-size: 0.7rem; }
+  .mech-meta-bar > :nth-last-child(-n+2) { display: none; }
+}
+
+.reduce-motion .mech-orb-3d,
+.reduce-motion .mech-orb-gear-outer,
+.reduce-motion .mech-orb-gear-inner,
+.reduce-motion .mech-orb-needle,
+.reduce-motion .mech-orb-needle-shadow,
+.reduce-motion .mech-orb-beam,
+.reduce-motion .mech-orb-star,
+.reduce-motion .mech-orb-edge {
+  animation: none !important;
+  transition: none !important;
+  stroke-dashoffset: 0 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mech-orb-3d,
+  .mech-orb-gear-outer,
+  .mech-orb-gear-inner,
+  .mech-orb-needle,
+  .mech-orb-needle-shadow,
+  .mech-orb-beam,
+  .mech-orb-star,
+  .mech-orb-edge {
+    animation: none !important;
+    transition: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}

@@ -1,0 +1,28 @@
+/* Direction A Nearby Healthcare Panel */
+.nearby-healthcare { padding: 20px; border: 1px solid var(--line-soft); border-radius: 20px; background: var(--bg-tint); margin: 18px 0 24px; }
+.nearby-heading { display: flex; align-items: center; gap: 13px; }
+.nearby-heading > span { display: grid; place-items: center; flex: 0 0 48px; height: 48px; border-radius: 14px; background: var(--warm-soft); color: var(--warm-deep); }
+.nearby-heading h2 { font-family: var(--font-display); margin: 0; font-size: 1.2rem; color: var(--brand-deep); }
+.nearby-heading p { margin: 4px 0 0; color: var(--ink-secondary); }
+.nearby-healthcare > p, .hospital-region-search > p, .hospital-domestic-maps > p { font-size: .86rem; line-height: 1.75; }
+.nearby-healthcare .nearby-location-button { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 52px; background: var(--brand) !important; color: #fffdf8 !important; border-color: var(--brand) !important; }
+.nearby-secondary-actions > button { background: var(--bg-surface) !important; }
+.hospital-region-search { padding: 0 0 6px; border-top: 1px solid var(--line-hair); }
+.nearby-status:empty { display: none; }
+.nearby-status { border-left: 3px solid var(--brand-mid); padding-left: 12px; color: var(--brand-deep); }
+.hospital-domestic-maps { padding: 16px; border-radius: 16px; background: var(--bg-surface); border: 1px solid var(--line-hair); margin-top: 16px; }
+.hospital-domestic-maps h3 { margin: 0; color: var(--brand-deep); }
+.hospital-results { margin-top: 20px; }
+.nearby-hospital-card { border: 1px solid var(--line-soft); padding: 16px; border-radius: 16px; background: var(--bg-surface); box-shadow: var(--shadow-xs); margin: 12px 0; }
+.hospital-card-title h4 { font-size: 1.05rem; line-height: 1.55; margin: 0; color: var(--brand-deep); }
+.hospital-card-title > span { display: inline-block; margin-top: 7px; padding: 4px 10px; background: var(--bg-tint); border-radius: var(--radius-pill); color: var(--brand-deep); font-size: .8rem; font-weight: 650; }
+.nearby-hospital-card .hospital-source { font-size: .85rem; display: inline-flex; align-items: center; min-height: 48px; overflow-wrap: anywhere; color: var(--brand); }
+.nearby-hospital-card .living-actions { margin-bottom: 0; }
+@media (max-width: 360px) {
+  .nearby-healthcare { padding: 16px; }
+  .nearby-heading { gap: 10px; }
+  .nearby-heading > span { flex-basis: 44px; height: 44px; }
+  .nearby-healthcare .living-actions { flex-direction: column; }
+  .nearby-healthcare .living-actions > a { min-width: 0; width: 100%; }
+}
+.large-text .nearby-heading { align-items: flex-start; flex-direction: column; }

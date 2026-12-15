@@ -1,0 +1,243 @@
+/* Unified Assistive Hardware Telemetry Dock
+ * Adapts automatically to both Pure Native Edition and Black-Gold 3D Mechanical Edition.
+ */
+.hw-dock {
+  margin: 0 0 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-soft);
+  background: var(--bg-surface);
+  overflow: hidden;
+  transition: border-color 180ms ease;
+}
+.hw-dock.is-compact {
+  margin: 4px 10px 4px;
+}
+
+.hw-dock.is-live {
+  border-color: var(--ok);
+}
+.hw-dock.is-warning {
+  border-color: var(--warm);
+}
+.hw-dock.is-critical {
+  border-color: var(--signal);
+}
+
+.hw-dock-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  min-height: 40px;
+}
+
+.hw-dock-summary {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--brand-deep);
+  text-align: left;
+  box-shadow: none;
+}
+
+.hw-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--ink-muted);
+}
+.hw-dock.is-live .hw-dot { background: var(--ok); }
+.hw-dock.is-warning .hw-dot { background: var(--warm); }
+.hw-dock.is-critical .hw-dot {
+  background: var(--signal);
+  box-shadow: 0 0 0 4px var(--signal-soft);
+}
+
+.hw-summary-text {
+  font-size: 0.78rem;
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hw-dock.is-critical .hw-summary-text {
+  color: var(--signal);
+}
+
+.hw-dock-quick {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.hw-quick-alert,
+.hw-toggle-btn {
+  min-height: 30px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  border: 1px solid var(--line-soft);
+  background: var(--bg-canvas);
+  color: var(--brand-deep);
+  font-size: 0.72rem;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: none;
+}
+.hw-quick-alert {
+  border-color: var(--signal-line);
+  background: var(--signal-soft);
+  color: var(--signal);
+}
+.hw-dock.is-open .hw-toggle-btn svg {
+  transform: rotate(90deg);
+}
+
+.hw-dock-panel {
+  padding: 10px 12px 12px;
+  border-top: 1px solid var(--line-hair);
+  display: grid;
+  gap: 10px;
+  background: var(--bg-canvas);
+}
+
+.hw-panel-group {
+  display: grid;
+  gap: 6px;
+}
+.hw-panel-group small {
+  font-size: 0.7rem;
+  font-weight: 650;
+  color: var(--ink-secondary);
+}
+
+.hw-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hw-btn-row button {
+  min-height: 32px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--line-soft);
+  background: var(--bg-surface);
+  color: var(--brand-deep);
+  font-size: 0.74rem;
+  font-weight: 600;
+  box-shadow: none;
+}
+.hw-btn-row button:hover {
+  border-color: var(--brand);
+  background: var(--bg-tint);
+}
+.hw-btn-row.is-stress button {
+  border-color: var(--warm-soft);
+  font-size: 0.71rem;
+}
+.hw-btn-row button.is-ok {
+  border-color: var(--ok-soft);
+  color: var(--ok);
+}
+.hw-btn-row button.is-muted {
+  color: var(--ink-secondary);
+}
+
+.hw-device-list {
+  display: grid;
+  gap: 6px;
+}
+.hw-device-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-surface);
+}
+.hw-device-card > div {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.hw-device-card strong {
+  font-size: 0.78rem;
+  color: var(--brand-deep);
+}
+.hw-device-card span {
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+}
+.hw-device-card em {
+  flex: none;
+  font-style: normal;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--bg-tint);
+  color: var(--brand);
+}
+
+.hw-alert-box {
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--signal-line);
+  background: var(--signal-soft);
+  display: grid;
+  gap: 6px;
+}
+.hw-alert-box p {
+  margin: 0;
+  display: grid;
+  gap: 2px;
+}
+.hw-alert-box strong {
+  font-size: 0.78rem;
+  color: var(--signal);
+}
+.hw-alert-box span {
+  font-size: 0.74rem;
+  color: var(--ink-primary);
+}
+.hw-alert-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 2px;
+}
+.hw-alert-actions button {
+  min-height: 36px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--line-soft);
+  background: var(--bg-surface);
+  color: var(--brand-deep);
+  font-size: 0.76rem;
+  font-weight: 650;
+  box-shadow: none;
+}
+.hw-alert-actions button.is-primary {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.hw-status-note {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}

@@ -1,0 +1,13 @@
+/* Direction A Disability Category Selector & Combined Guidance */
+.disability-selector { margin: 18px 0; padding: 18px; border: 1px solid var(--line-soft); border-radius: 20px; background: var(--bg-surface); box-shadow: var(--shadow-card); font-size: 16px; line-height: 1.7; overflow-wrap: anywhere; }
+.disability-selector h2 { font-family: var(--font-display); font-size: 1.2rem; color: var(--brand-deep); margin: 0 0 10px; }
+.disability-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.disability-selector button, .disability-selector select { min-height: 48px; border: 1px solid var(--line-control); border-radius: var(--radius-sm); background: var(--bg-surface); color: var(--brand-deep); font: inherit; font-weight: 600; padding: 8px 10px; max-width: 100%; }
+.disability-selector button[aria-pressed=true] { background: var(--bg-tint); border: 2px solid var(--brand); color: var(--brand-deep); }
+.disability-selector label { display: flex; flex-direction: column; margin: 10px 0; color: var(--brand-deep); font-weight: 600; }
+.disability-selector fieldset { min-width: 0; border: 1px solid var(--line-soft); border-radius: var(--radius-md); margin: 14px 0; padding: 14px; }
+.disability-selector legend { font-weight: 700; color: var(--brand-deep); padding: 0 6px; }
+.disability-selector :focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.disability-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.disability-badges span { border: 1px solid var(--line-soft); background: var(--bg-tint); color: var(--brand-deep); padding: 3px 9px; border-radius: var(--radius-pill); font-size: .82rem; font-weight: 600; }
+.disability-combined { margin-bottom: 16px; padding: 14px 16px; border: 1.5px solid var(--warm-line); background: var(--warm-soft); border-radius: var(--radius-md); color: var(--warm-deep); }

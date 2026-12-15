@@ -1,0 +1,107 @@
+/* Mechanical Astrolabe Iris Portal Transition */
+.mech-portal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.mech-portal-veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at var(--portal-x, 50%) var(--portal-y, 50%), rgba(18, 21, 29, 0.88) 0%, rgba(6, 7, 10, 0.97) 68%);
+  animation: mech-veil-in 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mech-portal-overlay.is-revealing .mech-portal-veil {
+  animation: mech-veil-out 300ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mech-portal-core {
+  position: relative;
+  width: 248px;
+  height: 248px;
+  display: grid;
+  place-items: center;
+  animation: mech-core-in 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mech-portal-overlay.is-revealing .mech-portal-core {
+  animation: mech-core-out 300ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mech-portal-gear {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.mech-portal-gear.outer {
+  animation: mech-gear-cw 560ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.mech-portal-gear.inner {
+  animation: mech-gear-ccw 560ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mech-portal-readout {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: rgba(9, 11, 15, 0.88);
+  border: 1px solid rgba(240, 213, 155, 0.44);
+  text-align: center;
+  box-shadow: 0 0 28px rgba(214, 178, 108, 0.22);
+}
+.mech-portal-angle {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #d6b26c;
+}
+.mech-portal-readout strong {
+  font-size: 1.06rem;
+  font-weight: 750;
+  color: #fff8e7;
+  letter-spacing: 0.04em;
+}
+.mech-portal-readout small {
+  font-size: 0.72rem;
+  color: #b4b9c4;
+}
+
+@keyframes mech-veil-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes mech-veil-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes mech-core-in {
+  from { opacity: 0; transform: scale(0.68); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes mech-core-out {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.42); }
+}
+@keyframes mech-gear-cw {
+  from { transform: rotate(var(--portal-deg, 0deg)); }
+  to { transform: rotate(calc(var(--portal-deg, 0deg) + 75deg)); }
+}
+@keyframes mech-gear-ccw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-95deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mech-portal-overlay { display: none; }
+}

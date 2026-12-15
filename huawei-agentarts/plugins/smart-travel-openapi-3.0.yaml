@@ -1,0 +1,174 @@
+openapi: 3.0.3
+info:
+  title: 智能无碍行 · 华为云智果 AgentArts 自定义无障碍安全插件 API
+  version: 1.0.0
+  description: >
+    除标准 MCP 协议（POST /mcp）外，本 OpenAPI 3.0.3 规范支持在华为云智果（AgentArts）平台直接导入为自定义插件（Plugin），
+    暴露 5 个确定性无障碍安全工具、5-Agent 协同编排入口与 12 用例反幻觉自动化评测接口。
+servers:
+  - url: https://your-huawei-ecs-domain
+    description: 华为云 ECS / CCE 公网部署地址（本地联调可替换为 http://127.0.0.1:5174）
+paths:
+  /api/huawei/status:
+    get:
+      operationId: getHuaweiPlatformStatus
+      summary: 查询华为云全栈服务（MaaS/AgentArts/RDS/Redis/SIS/OBS/MCP）实时状态
+      responses:
+        "200":
+          description: 返回双赛道底座连接状态与降级模式
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/huawei/tools/route_disability_profile:
+    post:
+      operationId: routeDisabilityProfile
+      summary: 解析六类法定残障与多重残障组合画像，推导交互输出约束
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [selections]
+              properties:
+                selections:
+                  type: array
+                  items:
+                    type: object
+                    required: [category]
+                    properties:
+                      category:
+                        type: string
+                        enum: [vision, hearing, speech, physical, intellectual, mental]
+                      grade:
+                        type: integer
+                        minimum: 1
+                        maximum: 4
+                      accompaniment:
+                        type: boolean
+                homeDoorCm:
+                  type: number
+                seatWidthCm:
+                  type: number
+      responses:
+        "200":
+          description: 残障画像路由与交互适配策略
+  /api/huawei/tools/audit_assistive_product:
+    post:
+      operationId: auditAssistiveProduct
+      summary: 辅具商品原文取证、多源参数冲突检测与居家门宽保守校验
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [sources]
+              properties:
+                sources:
+                  type: array
+                  items:
+                    type: object
+                    required: [id, name, kind, text]
+                    properties:
+                      id: { type: string }
+                      name: { type: string }
+                      kind: { type: string, enum: [merchant, manual, reply, review] }
+                      text: { type: string }
+                doorCm: { type: number }
+                elevatorDoorCm: { type: number }
+      responses:
+        "200":
+          description: 原文引证事实、来源冲突清单、门宽评估与商家追问清单
+  /api/huawei/tools/plan_accessible_travel:
+    post:
+      operationId: planAccessibleTravel
+      summary: 生成确定性 A-E 五阶段无障碍出行清单与诚实信息缺口预估
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [mode]
+              properties:
+                mode: { type: string, enum: [rail, plane, metro, bus, taxi] }
+                from: { type: string }
+                to: { type: string }
+                date: { type: string }
+                carrier: { type: string }
+                disabilityProfile: { type: object }
+                device: { type: object }
+      responses:
+        "200":
+          description: A-E 五阶段出行清单与完整度统计
+  /api/huawei/tools/verify_evidence_safety:
+    post:
+      operationId: verifyEvidenceSafety
+      summary: 独立反幻觉安全守门（拦截民航 300Wh 超限、未核对电池放行、虚假电梯状态与越界医疗承诺）
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [draftClaims]
+              properties:
+                draftClaims:
+                  type: array
+                  items: { type: string }
+                mode: { type: string }
+                batteryWh: { type: number }
+                batteryConfirmed: { type: boolean }
+                conflictsCount: { type: number }
+                missingGapCount: { type: number }
+      responses:
+        "200":
+          description: 守门裁决与拦截清单
+  /api/huawei/tools/compose_care_escort:
+    post:
+      operationId: composeCareEscort
+      summary: 生成分步执行指引与高对比度现场大字求助沟通卡文案
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [destination]
+              properties:
+                destination: { type: string }
+                disabilityNames:
+                  type: array
+                  items: { type: string }
+                deviceSummary: { type: string }
+                includeHospitalPrep: { type: boolean }
+      responses:
+        "200":
+          description: 单步指引列表与大字求助沟通卡文案
+  /api/huawei/agents/run:
+    post:
+      operationId: runFiveAgentWorkflow
+      summary: 执行完整 5-Agent 协同编排并写入 Redis 缓存与 RDS 审计日志
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                scenarioId: { type: string }
+                prompt: { type: string }
+                homeDoorCm: { type: number }
+                mode: { type: string, enum: [rail, plane, metro] }
+      responses:
+        "200":
+          description: 5-Agent 执行轨迹、反幻觉守门记录与可落地产物
+  /api/huawei/eval/run:
+    post:
+      operationId: runAgentArtsEvaluation
+      summary: 运行 12 用例反幻觉与无障碍合规自动化基准评测，输出可量化指标
+      responses:
+        "200":
+          description: 包含幻觉拦截率、冲突检出率、门宽准确率与 P95 延迟的评测报告

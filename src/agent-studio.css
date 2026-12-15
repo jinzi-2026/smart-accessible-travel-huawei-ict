@@ -1,0 +1,631 @@
+/* Huawei Cloud Multi-Agent Orchestration Studio
+ * Seamlessly adapts to BOTH Black-Gold Mech Edition and Pure Native Edition via design tokens.
+ */
+.agent-studio-screen {
+  padding-bottom: 48px;
+}
+
+.agent-studio-screen .page-heading h1 {
+  font-size: clamp(1.22rem, 4.4vw, 1.46rem);
+  letter-spacing: -0.01em;
+}
+
+.agent-cloud-bar,
+.agent-input-card,
+.agent-summary-card,
+.agent-revision-card,
+.agent-trace-section,
+.agent-guardrail-card,
+.agent-handoff-card,
+.agent-eval-card,
+.agent-audit-footer {
+  margin-bottom: 14px;
+  padding: 15px 16px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line-soft);
+  background: var(--bg-surface);
+}
+
+.agent-cloud-bar h2,
+.agent-input-card h2,
+.agent-revision-card h2,
+.agent-trace-section h2,
+.agent-guardrail-card h2,
+.agent-handoff-card h2 {
+  margin: 0 0 11px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--brand-deep);
+}
+
+.agent-bar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.agent-bar-head strong { font-size: 0.9rem; color: var(--brand-deep); }
+.agent-bar-head span {
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.agent-service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.agent-service-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+  min-width: 0;
+}
+.agent-service-chip:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+.agent-service-chip i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--warm);
+  flex: none;
+}
+.agent-service-chip.is-live i {
+  background: var(--ok);
+}
+.agent-service-chip > div { min-width: 0; display: grid; }
+.agent-service-chip strong {
+  font-size: 0.78rem;
+  color: var(--brand-deep);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.agent-service-chip small {
+  font-size: 0.68rem;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.agent-scenario-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.agent-scenario-btn {
+  width: 100%;
+  text-align: left;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-soft);
+  background: var(--bg-canvas);
+  color: var(--brand-deep);
+  display: grid;
+  gap: 3px;
+  box-shadow: none;
+}
+.agent-scenario-btn strong { font-size: 0.88rem; line-height: 1.35; }
+.agent-scenario-btn span { font-size: 0.74rem; color: var(--ink-secondary); }
+.agent-scenario-btn.active {
+  border-color: var(--brand);
+  background: var(--bg-tint);
+}
+.agent-scenario-btn.active span { color: var(--brand); font-weight: 600; }
+
+.agent-field {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 12px;
+  font-size: 0.84rem;
+  font-weight: 650;
+  color: var(--brand-deep);
+}
+.agent-param-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.agent-param-row label {
+  display: grid;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  color: var(--brand-deep);
+}
+
+/* 协同结果总览卡 */
+.agent-summary-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.agent-engine-pill {
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--bg-tint);
+  border: 1px solid var(--line-soft);
+  color: var(--brand);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+.agent-summary-head small {
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+}
+.agent-exec-copy {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+.agent-metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+.agent-metrics-strip > div {
+  padding: 8px 6px;
+  text-align: center;
+  border-right: 1px solid var(--line-hair);
+  display: grid;
+  gap: 2px;
+}
+.agent-metrics-strip > div:last-child { border-right: 0; }
+.agent-metrics-strip small { font-size: 0.68rem; color: var(--ink-secondary); }
+.agent-metrics-strip strong { font-size: 0.92rem; color: var(--brand-deep); font-variant-numeric: tabular-nums; }
+.agent-metrics-strip strong.is-alert { color: var(--signal); }
+.agent-persist-note {
+  margin: 9px 0 0;
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+}
+.agent-eco-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+.agent-eco-actions button,
+.agent-eval-btn {
+  min-height: 44px;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-soft);
+  background: var(--bg-canvas);
+  color: var(--brand-deep);
+  font-size: 0.8rem;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: none;
+}
+.agent-eco-actions button:hover,
+.agent-eval-btn:hover {
+  border-color: var(--brand);
+  background: var(--bg-tint);
+}
+.agent-eco-note {
+  margin: 8px 0 0;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tint);
+  color: var(--brand);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+.agent-eval-desc {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+.agent-eval-btn {
+  width: 100%;
+  margin-bottom: 10px;
+  border-color: var(--brand);
+  background: var(--bg-tint);
+  color: var(--brand);
+}
+.agent-eval-metrics {
+  margin-bottom: 6px;
+}
+.agent-eval-list {
+  display: grid;
+  gap: 6px;
+  margin-top: 6px;
+}
+.agent-eval-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+}
+.agent-eval-row > div {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.agent-eval-row strong {
+  font-size: 0.78rem;
+  color: var(--brand-deep);
+}
+.agent-eval-row span {
+  font-size: 0.7rem;
+  color: var(--ink-secondary);
+}
+.agent-eval-row em {
+  flex: none;
+  font-style: normal;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+}
+.agent-eval-row em.is-pass {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+.agent-eval-row em.is-fail {
+  background: var(--signal-soft);
+  color: var(--signal);
+}
+
+/* 5-Agent 步进调用链 */
+.agent-trace-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.agent-step-card {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 13px 12px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+}
+.agent-step-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--brand);
+}
+.agent-step-card.is-flagged::before { background: var(--warm); }
+.agent-step-card.is-intercepted::before { background: var(--signal); }
+.agent-step-card.is-revised::before { background: var(--ok); }
+.agent-step-card.is-skipped::before { background: var(--ink-muted); }
+.agent-step-card.is-skipped { opacity: 0.84; }
+
+.agent-hw-linked-note {
+  margin: 9px 0 0;
+  padding: 6px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tint);
+  color: var(--brand);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.agent-blackboard-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+.agent-blackboard-strip span {
+  padding: 3px 8px;
+  border-radius: 5px;
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.agent-revision-card {
+  border-color: var(--warm);
+}
+.agent-loop-stage {
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+  margin-bottom: 8px;
+}
+.agent-loop-stage:last-child { margin-bottom: 0; }
+.agent-loop-stage.is-veto {
+  border-color: var(--signal-line);
+  background: var(--signal-soft);
+}
+.agent-loop-stage.is-revised {
+  border-color: var(--ok-soft);
+  background: var(--ok-soft);
+}
+.agent-loop-stage strong {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--brand-deep);
+  margin-bottom: 4px;
+}
+.agent-loop-stage.is-veto strong { color: var(--signal); }
+.agent-loop-stage.is-revised strong { color: var(--ok); }
+.agent-loop-stage p {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink-primary);
+}
+.agent-loop-stage ul {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  font-size: 0.76rem;
+  line-height: 1.48;
+  color: var(--ink-primary);
+}
+
+.agent-step-purpose {
+  margin: 0 0 6px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: var(--bg-surface);
+  border: 1px solid var(--line-hair);
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+.agent-step-purpose em {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--brand);
+}
+.agent-step-reason {
+  margin: 0 0 8px;
+  font-size: 0.73rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+.agent-reservation-preview {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+}
+.agent-reservation-preview small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: var(--brand);
+  margin-bottom: 5px;
+}
+.agent-reservation-preview pre {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink-primary);
+}
+.agent-sync-btn {
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--brand);
+  background: var(--bg-tint);
+  color: var(--brand);
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: none;
+}
+
+.agent-step-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 6px;
+}
+.agent-step-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--bg-tint);
+  color: var(--brand);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 750;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.agent-step-meta {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+.agent-step-meta strong { font-size: 0.9rem; color: var(--brand-deep); }
+.agent-step-meta small { font-size: 0.72rem; color: var(--ink-secondary); }
+
+.agent-status-badge {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+.agent-status-badge.is-flagged { background: var(--warm-soft); color: var(--warm-deep); }
+.agent-status-badge.is-intercepted { background: var(--signal-soft); color: var(--signal); }
+.agent-status-badge.is-revised { background: var(--bg-tint); color: var(--brand); }
+.agent-status-badge.is-skipped { background: var(--bg-surface); color: var(--ink-secondary); border: 1px solid var(--line-hair); }
+
+.agent-step-summary {
+  margin: 0 0 8px;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+.agent-tool-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.agent-tool-tags span {
+  padding: 2px 7px;
+  border-radius: 5px;
+  border: 1px solid var(--line-hair);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+}
+.agent-kb-quote {
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: var(--bg-surface);
+  border-left: 2px solid var(--brand);
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* 安全拦截警示区 */
+.agent-guardrail-card {
+  border-color: var(--signal-line);
+}
+.agent-alert-item {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--signal-soft);
+  margin-bottom: 8px;
+}
+.agent-alert-item:last-child { margin-bottom: 0; }
+.agent-alert-item strong { display: block; font-size: 0.84rem; color: var(--signal); line-height: 1.45; }
+.agent-alert-item p { margin: 4px 0 0; font-size: 0.8rem; color: var(--ink-primary); line-height: 1.45; }
+
+/* 联动核心模块区 */
+.agent-signboard-preview {
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: var(--radius-md);
+  background: #0d1016;
+  border: 1px solid var(--line-control);
+  color: #fffaf0;
+}
+.agent-signboard-preview small {
+  display: block;
+  font-size: 0.72rem;
+  color: #d6b26c;
+  margin-bottom: 4px;
+}
+.agent-signboard-preview p {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+  line-height: 1.55;
+  color: #fffaf0;
+}
+
+.agent-handoff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.agent-handoff-grid button {
+  min-height: 48px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-soft);
+  background: var(--bg-canvas);
+  color: var(--brand-deep);
+  font-size: 0.84rem;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  box-shadow: none;
+}
+.agent-handoff-grid button:hover {
+  border-color: var(--brand);
+  background: var(--bg-tint);
+}
+
+/* RDS 审计区 */
+.agent-audit-toggle {
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 2px;
+  border: 0;
+  background: transparent;
+  color: var(--brand);
+  font-size: 0.86rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: none;
+}
+.agent-audit-list {
+  display: grid;
+  gap: 7px;
+  margin-top: 8px;
+}
+.agent-audit-row {
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-hair);
+  background: var(--bg-canvas);
+  display: grid;
+  gap: 2px;
+}
+.agent-audit-row strong { font-size: 0.8rem; color: var(--brand-deep); font-family: var(--font-mono); }
+.agent-audit-row span { font-size: 0.74rem; color: var(--ink-secondary); }
+
+@media (max-width: 360px) {
+  .agent-service-grid,
+  .agent-param-row,
+  .agent-handoff-grid {
+    grid-template-columns: 1fr;
+  }
+  .agent-metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

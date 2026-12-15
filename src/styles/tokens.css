@@ -1,0 +1,132 @@
+/* Native Mobility & Care Design System
+ * Inspired by Transit, NHS App, Be My Eyes, Apple Health & HarmonyOS Native Design.
+ * Philosophy: Calm · Honest · Flat Solid Ink · Zero AI Gradients · Zero Card Nesting
+ * Neutral Canvas (#F4F5F6) · Pure White Surfaces (#FFFFFF) · Carbon Ink (#111315) · Civic Transit Green (#0E7C47)
+ */
+:root {
+  --font-display: 'HarmonyOS Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'HarmonyOS Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'SF Mono', 'HarmonyOS Sans SC', 'Cascadia Code', ui-monospace, monospace;
+
+  /* Neutral Native App Surfaces (HarmonyOS / iOS / NHS App) */
+  --bg-canvas: #f4f5f6;
+  --bg-canvas-rgb: 244 245 246;
+  --bg-surface: #ffffff;
+  --bg-surface-rgb: 255 255 255;
+  --bg-subtle: #eceef1;
+  --bg-tint: #eef7f2;
+  --bg-tint-hover: #e1f1e8;
+  --bg-warm-tint: #fdf5eb;
+
+  /* Civic Transit Green & Carbon Ink (Flat, High-Contrast, Non-AI Palette) */
+  --obsidian: #111315;
+  --obsidian-soft: #262b31;
+  --brand: #0e7c47;
+  --brand-deep: #111315;
+  --brand-mid: #0a683b;
+  --brand-soft: #eef7f2;
+
+  /* Purposeful Urgent Help Signal (Muted Editorial Crimson — used ONLY for urgent help) */
+  --signal: #c93b2b;
+  --signal-deep: #a52d20;
+  --signal-bright: #d94636;
+  --signal-soft: #fdf2f1;
+  --signal-line: rgba(201, 59, 43, 0.24);
+
+  /* Calm Semantic Statuses (always paired with text + icon) */
+  --warm: #a65c00;
+  --warm-deep: #7d4400;
+  --warm-soft: #fdf6ec;
+  --warm-line: rgba(166, 92, 0, 0.24);
+  --ok: #0e7c47;
+  --ok-soft: #eef7f2;
+  --danger: #c93b2b;
+  --danger-soft: #fdf2f1;
+  --danger-line: rgba(201, 59, 43, 0.26);
+
+  /* Crisp Ink Hierarchy (17:1 primary, 6.4:1 secondary on pure white) */
+  --ink-primary: #111315;
+  --ink-secondary: #596069;
+  --ink-tertiary: #848c96;
+
+  /* Razor-Clean Structural Hairlines (No heavy grey boxes) */
+  --line-hair: #eceef1;
+  --line-soft: #e2e5e9;
+  --line-control: #cfd5dc;
+  --line-strong: rgba(14, 124, 71, 0.45);
+
+  /* Whisper-Quiet Native Elevation (Flat-first, zero colored glow) */
+  --shadow-xs: none;
+  --shadow-keycap: none;
+  --shadow-card: 0 1px 2px rgba(17, 19, 21, 0.03);
+  --shadow-elevated: 0 4px 16px rgba(17, 19, 21, 0.08);
+  --shadow-frame: 0 12px 40px -12px rgba(17, 19, 21, 0.14), 0 0 0 1px rgba(17, 19, 21, 0.06);
+
+  /* Restrained Native Radii (10px–16px, never bubbly 28px blobs) */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* Crisp Native Motion */
+  --ease-tactile: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+
+  /* High-Visibility Accessible Focus Ring */
+  --focus-ring: #0e7c47;
+
+  /* Legacy CSS Variable Bridge */
+  --navy: var(--brand);
+  --navy-deep: var(--brand-deep);
+  --ink: var(--ink-primary);
+  --muted: var(--ink-secondary);
+  --line: var(--line-soft);
+  --surface: var(--bg-surface);
+  --paper: var(--bg-canvas);
+  --blue-soft: var(--bg-tint);
+  --blue-mid: var(--bg-tint-hover);
+  --teal: var(--brand-mid);
+  --teal-soft: var(--bg-tint);
+  --amber: var(--warm);
+  --amber-soft: var(--warm-soft);
+  --shadow: var(--shadow-card);
+
+  /* Campus Theme Bridge */
+  --campus-wash: 0.96;
+  --campus-paper: 244 245 246;
+  --campus-card: #ffffff;
+  --campus-ink: var(--brand-deep);
+  --campus-muted: var(--ink-secondary);
+
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  line-break: strict;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color: var(--ink-primary);
+  background-color: var(--bg-canvas);
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+time, table, input[type="number"], .fit-design-grid strong, .score-ring, .travel-completion-count {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Elder Mode & Large Text AAA High-Contrast Overrides */
+.elder-mode {
+  --bg-canvas: #ffffff;
+  --bg-canvas-rgb: 255 255 255;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f3f5;
+  --bg-tint: #e8f5ee;
+  --ink-primary: #000000;
+  --ink-secondary: #22262a;
+  --line-hair: #d4d8dd;
+  --line-soft: #b8bfc7;
+  --line-control: #6c7580;
+  --campus-paper: 255 255 255;
+  --campus-card: #ffffff;
+}

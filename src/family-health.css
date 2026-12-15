@@ -1,0 +1,244 @@
+/* Privacy-First Family Real-Time Health & Assistive Device Care Dashboard */
+.family-health-board {
+  margin: 16px 0;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.family-health-board.is-critical {
+  border-color: #dc2626;
+  background: #fff8f8;
+}
+
+.family-health-board.is-stale {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+
+.family-health-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.family-health-head h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.family-freshness-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.family-freshness-pill.is-live {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.family-freshness-pill.is-stale {
+  background: #e2e8f0;
+  color: #334155;
+  border: 1px solid #94a3b8;
+}
+
+.family-freshness-pill.is-nodata {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+.family-alert-banner {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fef2f2;
+  border: 2px solid #dc2626;
+  color: #7f1d1d;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.family-alert-banner strong {
+  font-size: 0.98rem;
+  color: #991b1b;
+}
+
+.family-alert-banner ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.family-alert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.family-call-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #b91c1c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.family-device-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.family-health-board.is-stale .family-device-grid {
+  opacity: 0.6;
+}
+
+.family-device-card {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.family-device-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.family-device-top strong {
+  font-size: 0.94rem;
+  color: #0f172a;
+}
+
+.family-source-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+  white-space: nowrap;
+}
+
+.family-source-tag.is-sim {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.family-vitals-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+  gap: 8px;
+}
+
+.family-vital-tile {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.family-vital-tile.is-danger {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.family-vital-tile small {
+  display: block;
+  font-size: 0.74rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.family-vital-tile strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 1.24rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+}
+
+.family-vital-tile.is-danger strong {
+  color: #b91c1c;
+}
+
+.family-daily-strip {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  font-size: 0.88rem;
+  color: #334155;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.family-help-card-box {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.family-help-card-box small {
+  display: block;
+  font-size: 0.76rem;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.family-boundary-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #475569;
+  line-height: 1.48;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 10px;
+}
+
+.family-live-sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  color: #065f46;
+  font-size: 0.84rem;
+  font-weight: 700;
+}

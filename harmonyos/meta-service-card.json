@@ -1,0 +1,40 @@
+{
+  "schema": "harmonyos.atomic-service.form-config.v1",
+  "bundleName": "com.smarttravel.accessible.huawei",
+  "description": "面向鸿蒙 HarmonyOS 元服务的万能卡片声明：桌面一键呼出高对比度大字求助卡与当日无障碍出行 A-E 清单",
+  "forms": [
+    {
+      "name": "AccessibleSosCard",
+      "displayName": "大字求助沟通卡",
+      "description": "点击立即全屏亮出大字无障碍协助说明，免登录、离线可用。",
+      "src": "./ets/widget/pages/AccessibleSosCard.ets",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "isDefault": true,
+      "colorMode": "auto",
+      "supportDimensions": ["2*2", "2*4"],
+      "defaultDimension": "2*2",
+      "updateEnabled": false,
+      "deepLink": "smarttravel://open?hash=%23help&theme=mech"
+    },
+    {
+      "name": "AccessibleTravelBriefCard",
+      "displayName": "无障碍出行 A-E 清单",
+      "description": "展示已确认辅具过门余量、重点旅客预约状态与反幻觉守门提醒。",
+      "src": "./ets/widget/pages/AccessibleTravelBriefCard.ets",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "isDefault": false,
+      "colorMode": "auto",
+      "supportDimensions": ["2*4", "4*4"],
+      "defaultDimension": "2*4",
+      "updateEnabled": true,
+      "scheduledUpdateTime": "07:30",
+      "deepLink": "smarttravel://open?hash=%23agent-studio"
+    }
+  ]
+}

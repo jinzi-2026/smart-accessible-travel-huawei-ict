@@ -1,0 +1,39 @@
+{
+  "name": "smart-accessible-travel-huawei-ict",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "start:huawei": "node server/huawei/cloud-server.mjs",
+    "mcp:stdio": "node mcp-server/index.mjs",
+    "eval:huawei": "node scripts/run-huawei-eval.mjs",
+    "benchmark:maas": "node server/huawei/benchmark-baseline-vs-ours.mjs",
+    "build": "node scripts/assert-plain-copy.mjs && node scripts/assert-travel-copy.mjs && tsc -b && vite build && node scripts/build-offline.mjs",
+    "check:travel-copy": "node scripts/assert-travel-copy.mjs",
+    "build:pages": "tsc -b && node scripts/build-pages.mjs",
+    "build:studio": "node scripts/assert-plain-copy.mjs && tsc -b && node scripts/build-studio.mjs",
+    "prepare:studio": "node scripts/prepare-studio.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "evaluate:ai": "node scripts/evaluate-ai.mjs",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.1.1",
+    "@mlc-ai/web-llm": "0.2.85",
+    "@vitejs/plugin-react": "^6.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.186.1",
+    "typescript": "^7.0.2",
+    "vite": "8.3.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.186.0"
+  }
+}

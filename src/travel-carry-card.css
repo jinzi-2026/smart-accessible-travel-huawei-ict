@@ -1,0 +1,31 @@
+/* Direction A Carry Card (high-clarity tactile travel voucher) */
+.travel-carry-card { padding: 22px 18px; border: 1px solid var(--line-soft); background: var(--bg-surface); border-radius: 20px; box-shadow: var(--shadow-card); margin-top: 24px; color: var(--ink-primary); font-size: max(16px, 1rem); line-height: 1.7; overflow-wrap: anywhere; }
+.travel-carry-card h2 { font-family: var(--font-display); font-size: 1.28em; line-height: 1.5; color: var(--brand-deep); margin: 0 0 12px; }
+.travel-carry-card h3 { font-size: 1.05em; line-height: 1.6; color: var(--brand-deep); margin: 18px 0 8px; }
+.travel-carry-card p { font-size: inherit; line-height: 1.7; margin: 8px 0 14px; color: var(--ink-secondary); }
+.travel-carry-text { border: 1px solid var(--line-soft); border-radius: var(--radius-md); background: var(--bg-canvas); padding: 16px; margin: 16px 0; }
+.travel-carry-text h3:first-child { margin-top: 0; }
+.travel-carry-text dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; margin: 16px 0; }
+.travel-carry-text dt { font-weight: 700; color: var(--brand-deep); }
+.travel-carry-text dd { min-width: 0; margin: 0; }
+.travel-carry-text ul { padding-left: 24px; margin: 8px 0 14px; }
+.travel-carry-card button, .travel-carry-card a.travel-carry-save {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  border: 1px solid var(--line-control); border-radius: var(--radius-sm); padding: 11px 16px;
+  background: var(--bg-surface); color: var(--brand-deep); font: inherit; font-weight: 650;
+  line-height: 1.55; text-decoration: none; white-space: normal; text-align: center;
+  margin: 4px 8px 4px 0; max-width: 100%;
+}
+.travel-carry-card .travel-carry-generate { background: var(--brand); color: #fffdf8; border-color: var(--brand); }
+.travel-carry-card button:disabled { opacity: .6; }
+.travel-carry-card :is(button,a):focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.travel-carry-previews { display: grid; gap: 18px; margin: 18px 0; }
+.travel-carry-previews figure { margin: 0; min-width: 0; }
+.travel-carry-previews img { display: block; width: 100%; height: auto; border: 1px solid var(--line-soft); border-radius: var(--radius-sm); background: var(--bg-surface); }
+.travel-carry-previews figcaption { font-size: inherit; line-height: 1.6; margin: 8px 0; color: var(--ink-secondary); }
+.travel-carry-card .travel-carry-error { color: var(--danger); font-weight: 700; }
+.travel-carry-contacts li { margin-bottom: 12px; }
+.travel-carry-contacts li > span { display: block; }
+.travel-carry-contacts .travel-carry-phone { display: block; width: fit-content; max-width: 100%; min-height: 48px; line-height: 1.6; padding: 10px 0; color: var(--brand); font-weight: 700; white-space: nowrap; word-break: normal; overflow-wrap: normal; text-underline-offset: 3px; }
+@media (max-width: 360px) { .travel-carry-card { padding: 18px 14px; } .travel-carry-text { padding: 12px; } .travel-carry-text dl { grid-template-columns: 1fr; gap: 3px; } .travel-carry-text dd { margin-bottom: 10px; } }
+@media (forced-colors: active) { .travel-carry-card, .travel-carry-text { background: Canvas; color: CanvasText; border-color: CanvasText; } .travel-carry-card :is(button,a.travel-carry-save) { background: ButtonFace; color: ButtonText; border-color: ButtonText; } }

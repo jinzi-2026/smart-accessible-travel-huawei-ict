@@ -1,0 +1,1725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>智能无碍行 · 三套破局高审美方向交互展示板</title>
+<style>
+  :root {
+    --font-serif: 'Segoe UI', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+    --font-sans: 'Segoe UI', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif;
+    --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace;
+    font-synthesis: none;
+    line-break: strict;
+    -webkit-font-smoothing: antialiased;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #141513;
+    color: #efede8;
+    font-family: var(--font-sans);
+  }
+  button { font: inherit; cursor: pointer; }
+  button:focus-visible { outline: 2.5px solid #e85a1b; outline-offset: 2px; }
+
+  /* Gallery Header */
+  .gallery-top {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 36px 32px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .gallery-title-group { max-width: 780px; }
+  .gallery-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: #9c988e;
+    margin-bottom: 10px;
+  }
+  .gallery-kicker i {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #d95128;
+  }
+  .gallery-top h1 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700;
+    line-height: 1.25;
+    color: #f7f4ed;
+    letter-spacing: -0.01em;
+  }
+  .gallery-top p {
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 1.65;
+    color: #a6a298;
+  }
+  .gallery-modes {
+    display: inline-flex;
+    gap: 6px;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 999px;
+  }
+  .gallery-modes button {
+    border: 0;
+    background: transparent;
+    color: #aaa69c;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 160ms ease;
+  }
+  .gallery-modes button.active {
+    background: #f5f2eb;
+    color: #141513;
+  }
+
+  /* Showboard Stage (asymmetric hero showcase, never boring equal table) */
+  .stage {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 36px 28px 72px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(360px, 1fr));
+    gap: 32px;
+    align-items: start;
+  }
+  .stage.focus-mode {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+  .stage.focus-mode .dir-col:not(.is-focused) { display: none; }
+  .stage.focus-mode .dir-col { width: min(100%, 440px); }
+
+  @media (max-width: 1220px) {
+    .stage { grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); }
+  }
+  @media (max-width: 440px) {
+    .stage { padding: 20px 12px 56px; grid-template-columns: 1fr; }
+    .gallery-top { padding: 24px 16px 18px; }
+  }
+
+  .dir-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+  .dir-col:nth-child(2) { margin-top: 26px; }
+  .stage.focus-mode .dir-col:nth-child(2) { margin-top: 0; }
+
+  .dir-card-head {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 0 4px;
+  }
+  .dir-meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .dir-num {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: #9e9a90;
+  }
+  .dir-swatches {
+    display: inline-flex;
+    gap: 5px;
+    align-items: center;
+  }
+  .dir-swatches span {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+  }
+  .dir-card-head h2 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 21px;
+    font-weight: 700;
+    color: #f7f4ed;
+  }
+  .dir-card-head p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #9b978d;
+  }
+
+  /* Realistic Sleek Phone Shell */
+  .phone-bezel {
+    width: 100%;
+    max-width: 396px;
+    margin: 0 auto;
+    height: 812px;
+    border-radius: 44px;
+    padding: 10px;
+    background: linear-gradient(155deg, #2d2f2c 0%, #171817 100%);
+    box-shadow:
+      0 34px 80px -20px rgba(0, 0, 0, 0.72),
+      0 0 0 1px rgba(255, 255, 255, 0.12),
+      inset 0 1px 1px rgba(255, 255, 255, 0.18);
+    position: relative;
+  }
+  .phone-screen {
+    width: 100%;
+    height: 100%;
+    border-radius: 35px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .phone-notch {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 96px;
+    height: 24px;
+    border-radius: 999px;
+    background: #0d0e0d;
+    z-index: 40;
+    pointer-events: none;
+  }
+  .phone-scroll {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    position: relative;
+  }
+  .phone-scroll::-webkit-scrollbar { display: none; }
+
+  /* =========================================================================
+     DIRECTION 1: 行旅册 · 建筑测绘与水墨行记 (Architectural Zine & Eastern Blueprint)
+     ========================================================================= */
+  .d1-screen {
+    background-color: #f3eee4;
+    background-image:
+      radial-gradient(rgba(30, 26, 20, 0.045) 0.65px, transparent 0.65px),
+      linear-gradient(180deg, #f6f2e9 0%, #efe9dc 100%);
+    background-size: 16px 16px, 100% 100%;
+    color: #191815;
+  }
+  .d1-top-bar {
+    padding: 46px 20px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(25, 24, 21, 0.12);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: #5e5a50;
+  }
+  .d1-seal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px 7px;
+    border-radius: 4px;
+    background: #c83e2b;
+    color: #faf5ec;
+    font-family: var(--font-serif);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(200, 62, 43, 0.28);
+  }
+  .d1-hero {
+    padding: 18px 20px 16px;
+    position: relative;
+  }
+  .d1-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 12px;
+  }
+  .d1-hero h3 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #161512;
+  }
+  .d1-hero h3 em {
+    font-style: normal;
+    color: #c83e2b;
+  }
+  .d1-hero-sub {
+    margin: 8px 0 0;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: #57534a;
+  }
+  .d1-vert-stamp {
+    writing-mode: vertical-rl;
+    font-family: var(--font-serif);
+    font-size: 11px;
+    letter-spacing: 0.24em;
+    color: #6c665a;
+    border-left: 1px solid rgba(25, 24, 21, 0.2);
+    padding-left: 8px;
+    height: 76px;
+  }
+
+  /* Architectural Etched Campus Plate (inspired by gc-minimal-zine-poster s05_1!) */
+  .d1-plate {
+    margin: 0 20px 16px;
+    border: 1px solid rgba(25, 24, 21, 0.22);
+    background: #faf6ee;
+    position: relative;
+    overflow: hidden;
+  }
+  .d1-plate-visual {
+    height: 148px;
+    position: relative;
+    overflow: hidden;
+    background: #ebe4d6;
+  }
+  .d1-plate-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 42%;
+    filter: grayscale(100%) contrast(1.22) brightness(1.06);
+    opacity: 0.78;
+    mix-blend-mode: multiply;
+  }
+  /* Signature vermilion architectural highlight square */
+  .d1-red-focus {
+    position: absolute;
+    left: 44%;
+    top: 14%;
+    width: 74px;
+    height: 92px;
+    background: rgba(200, 62, 43, 0.56);
+    mix-blend-mode: multiply;
+    border: 1px solid rgba(200, 62, 43, 0.85);
+    pointer-events: none;
+  }
+  .d1-crosshair {
+    position: absolute;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: rgba(25, 24, 21, 0.65);
+    pointer-events: none;
+  }
+  .d1-plate-caption {
+    position: absolute;
+    left: 12px;
+    bottom: 10px;
+    background: rgba(250, 246, 238, 0.92);
+    padding: 5px 9px;
+    border: 1px solid rgba(25, 24, 21, 0.16);
+  }
+  .d1-plate-caption strong {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 13px;
+    color: #161512;
+  }
+  .d1-plate-caption span {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    color: #635e53;
+  }
+
+  /* Blueprint Ruler Strip inside Plate */
+  .d1-ruler {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid rgba(25, 24, 21, 0.16);
+    background: #f8f4eb;
+  }
+  .d1-ruler-cell {
+    padding: 10px 10px;
+    border-right: 1px solid rgba(25, 24, 21, 0.12);
+  }
+  .d1-ruler-cell:last-child { border-right: 0; }
+  .d1-ruler-cell small {
+    display: block;
+    font-size: 10px;
+    color: #6b665b;
+    margin-bottom: 2px;
+  }
+  .d1-ruler-cell b {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+    color: #161512;
+  }
+  .d1-ruler-cell b.warn { color: #c83e2b; }
+
+  /* Zine Interactive Ticket / Active Journey */
+  .d1-section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 4px 20px 8px;
+  }
+  .d1-section-head h4 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 15px;
+    font-weight: 700;
+    color: #161512;
+  }
+  .d1-section-head button {
+    border: 0;
+    background: none;
+    color: #c83e2b;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .d1-ticket {
+    margin: 0 20px 16px;
+    padding: 16px;
+    background: #fffcf6;
+    border: 1px solid rgba(25, 24, 21, 0.18);
+    position: relative;
+  }
+  .d1-ticket::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 4px;
+    background: #191815;
+  }
+  .d1-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .d1-route strong {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    color: #161512;
+  }
+  .d1-route-arc {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .d1-route-arc span {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #6b665b;
+  }
+  .d1-route-line {
+    width: 100%;
+    height: 1px;
+    border-top: 1px dashed rgba(25, 24, 21, 0.35);
+    position: relative;
+  }
+  .d1-route-line::after {
+    content: '';
+    position: absolute;
+    right: 0; top: -3px;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: #c83e2b;
+  }
+  .d1-step-pills {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .d1-step-pills span {
+    font-size: 11px;
+    padding: 3px 8px;
+    border: 1px solid rgba(25, 24, 21, 0.18);
+    background: #f5f0e6;
+    color: #2c2a25;
+  }
+  .d1-step-pills span.todo {
+    border-color: #c83e2b;
+    background: #fdf0ed;
+    color: #a62c1c;
+    font-weight: 600;
+  }
+  .d1-action-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .d1-btn-ink {
+    min-height: 44px;
+    border: 1px solid #161512;
+    background: #161512;
+    color: #faf6ee;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 8px 10px;
+    transition: transform 140ms ease;
+  }
+  .d1-btn-ink:active { transform: scale(0.98); }
+  .d1-btn-paper {
+    min-height: 44px;
+    border: 1px solid rgba(25, 24, 21, 0.32);
+    background: #faf6ee;
+    color: #161512;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 8px 10px;
+  }
+
+  /* Zine 3-Row Editorial Directory (Replaces cluttered 27-icon box wall!) */
+  .d1-index-list {
+    margin: 0 20px 92px;
+    border-top: 1px solid rgba(25, 24, 21, 0.22);
+  }
+  .d1-index-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 36px 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 2px;
+    border: 0;
+    border-bottom: 1px solid rgba(25, 24, 21, 0.12);
+    background: transparent;
+    text-align: left;
+    color: #161512;
+  }
+  .d1-index-row:hover { background: rgba(25, 24, 21, 0.03); }
+  .d1-index-roman {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    font-weight: 700;
+    color: #c83e2b;
+  }
+  .d1-index-row strong {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 15px;
+  }
+  .d1-index-row small {
+    display: block;
+    font-size: 11.5px;
+    color: #656055;
+    margin-top: 2px;
+  }
+  .d1-index-count {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #6c665a;
+    padding: 3px 7px;
+    border: 1px solid rgba(25, 24, 21, 0.16);
+  }
+
+  /* Zine Bottom Spine Navigation */
+  .d1-dock {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    background: rgba(246, 242, 233, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(25, 24, 21, 0.18);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 8px 10px 14px;
+    z-index: 25;
+  }
+  .d1-dock button {
+    border: 0;
+    background: transparent;
+    color: #6a6459;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 8px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+  .d1-dock button.active {
+    color: #161512;
+    font-weight: 700;
+  }
+  .d1-dock button.active::after {
+    content: '';
+    width: 18px;
+    height: 2px;
+    background: #c83e2b;
+  }
+
+  /* =========================================================================
+     DIRECTION 2: 器物盘 · 精密拟物物理仪表 (Braun × Teenage Engineering Instrument)
+     ========================================================================= */
+  .d2-screen {
+    background: #e9e7e1;
+    color: #161817;
+  }
+  .d2-bezel-top {
+    padding: 46px 18px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .d2-model-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #313432;
+  }
+  .d2-led {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #1ea861;
+    box-shadow: 0 0 8px rgba(30, 168, 97, 0.7);
+  }
+  .d2-hw-pill {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: #dad7cf;
+    color: #2e3230;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  /* Recessed OLED Telemetry Window */
+  .d2-oled {
+    margin: 2px 16px 14px;
+    border-radius: 20px;
+    padding: 16px;
+    background: radial-gradient(circle at 75% 20%, #1e2522 0%, #101211 75%);
+    color: #f3f1eb;
+    box-shadow:
+      inset 0 2px 8px rgba(0, 0, 0, 0.65),
+      0 1px 0 rgba(255, 255, 255, 0.85);
+    border: 1px solid #2b2f2d;
+    position: relative;
+  }
+  .d2-oled-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #8b948f;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .d2-oled-head b { color: #ff6b2b; }
+  .d2-oled-main {
+    display: grid;
+    grid-template-columns: 1fr 104px;
+    gap: 12px;
+    align-items: center;
+  }
+  .d2-oled-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    color: #faf8f2;
+  }
+  .d2-oled-big-num {
+    font-family: var(--font-mono);
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1;
+    color: #ff6b2b;
+    font-variant-numeric: tabular-nums;
+  }
+  .d2-oled-big-num small {
+    font-size: 13px;
+    color: #a4aba7;
+    margin-left: 4px;
+  }
+  .d2-oled-desc {
+    margin: 8px 0 0;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: #aeb5b0;
+  }
+  /* Crisp 3D Wireframe Silhouette Preview inside OLED */
+  .d2-wireframe {
+    width: 104px;
+    height: 104px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: grid;
+    place-items: center;
+    position: relative;
+  }
+  .d2-oled-metrics {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    font-family: var(--font-mono);
+  }
+  .d2-oled-metrics div small {
+    display: block;
+    font-size: 9.5px;
+    color: #7d8681;
+  }
+  .d2-oled-metrics div strong {
+    font-size: 13px;
+    color: #edf0ee;
+  }
+
+  /* SIGNATURE OBJECT: Physical Tactile Rotary Mode Dial + Detent Ticks */
+  .d2-deck {
+    margin: 0 16px 14px;
+    padding: 16px;
+    border-radius: 22px;
+    background: #f4f2ed;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    box-shadow:
+      0 8px 20px -10px rgba(0, 0, 0, 0.16),
+      inset 0 1px 0 #ffffff;
+  }
+  .d2-dial-layout {
+    display: grid;
+    grid-template-columns: 136px 1fr;
+    gap: 14px;
+    align-items: center;
+  }
+  .d2-dial-wrap {
+    width: 136px;
+    height: 136px;
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+  .d2-dial-ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(from -90deg, #ff6b2b 0deg var(--dial-arc, 90deg), #d5d2ca var(--dial-arc, 90deg) 360deg);
+    padding: 5px;
+    transition: all 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .d2-dial-ring-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #f4f2ed;
+  }
+  .d2-knob {
+    width: 102px;
+    height: 102px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #e4e1d9 65%, #d3cfc6 100%);
+    box-shadow:
+      0 10px 20px -6px rgba(0, 0, 0, 0.25),
+      inset 0 2px 3px rgba(255, 255, 255, 0.9);
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .d2-knob::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 14px;
+    border-radius: 99px;
+    background: #e85a1b;
+  }
+  .d2-knob-cap {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #ece9e2;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.15);
+    display: grid;
+    place-items: center;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    color: #3f4340;
+  }
+  .d2-mode-keys {
+    display: grid;
+    gap: 7px;
+  }
+  .d2-key {
+    min-height: 40px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: linear-gradient(180deg, #ffffff 0%, #eae7e0 100%);
+    box-shadow: 0 2px 0 #c9c5bc, inset 0 1px 0 #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 650;
+    color: #242725;
+    transition: all 120ms ease;
+  }
+  .d2-key:active { transform: translateY(2px); box-shadow: 0 0 0 #c9c5bc; }
+  .d2-key.active {
+    background: linear-gradient(180deg, #222624 0%, #141716 100%);
+    color: #f8f6f0;
+    border-color: #141716;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+  .d2-key.active i { background: #ff6b2b; }
+  .d2-key i {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: #c5c2b9;
+  }
+
+  /* Tactile Hardware Sliders & SOS Trigger */
+  .d2-pad-grid {
+    margin: 0 16px 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .d2-pad {
+    min-height: 78px;
+    padding: 12px 13px;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: linear-gradient(180deg, #faf9f5 0%, #e7e4dc 100%);
+    box-shadow: 0 3px 0 #c7c3ba, inset 0 1px 0 #ffffff;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #181a19;
+  }
+  .d2-pad:active { transform: translateY(2px); box-shadow: 0 1px 0 #c7c3ba; }
+  .d2-pad small {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #6b6e6a;
+  }
+  .d2-pad strong { font-size: 13.5px; }
+  .d2-pad.sos {
+    background: linear-gradient(180deg, #f36527 0%, #d4470d 100%);
+    border-color: #b53a08;
+    box-shadow: 0 3px 0 #993006, inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    color: #fffdf8;
+  }
+  .d2-pad.sos small { color: rgba(255, 255, 255, 0.8); }
+
+  .d2-slider-box {
+    margin: 0 16px 24px;
+    padding: 13px 15px;
+    border-radius: 16px;
+    background: #f4f2ed;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+  }
+  .d2-slider-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 650;
+    color: #2b2e2c;
+    margin-bottom: 6px;
+  }
+  .d2-slider-row span:last-child { font-family: var(--font-mono); color: #d4470d; }
+  .d2-slider-box input[type=range] {
+    width: 100%;
+    accent-color: #e85a1b;
+    cursor: pointer;
+  }
+
+  /* =========================================================================
+     DIRECTION 3: 柔光境 · 液态光影与空间卡片 (Luminous Spatial Glass & HarmonyOS Next)
+     ========================================================================= */
+  .d3-screen {
+    background:
+      radial-gradient(circle at 15% 12%, rgba(164, 224, 206, 0.85) 0%, transparent 48%),
+      radial-gradient(circle at 88% 22%, rgba(250, 217, 173, 0.78) 0%, transparent 45%),
+      radial-gradient(circle at 50% 88%, rgba(196, 223, 240, 0.65) 0%, transparent 52%),
+      #f2f5f3;
+    color: #12211d;
+  }
+  .d3-top {
+    padding: 48px 20px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .d3-greeting small {
+    display: block;
+    font-size: 11.5px;
+    color: #466159;
+    font-weight: 600;
+  }
+  .d3-greeting h3 {
+    margin: 2px 0 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0e261f;
+  }
+  .d3-avatar-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.62);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    font-size: 11.5px;
+    font-weight: 650;
+    color: #173a30;
+    box-shadow: 0 6px 18px -8px rgba(15, 50, 40, 0.18);
+  }
+
+  /* Live View Horizon Capsule (HarmonyOS Live View inspired!) */
+  .d3-live-pill {
+    margin: 4px 18px 16px;
+    padding: 13px 16px;
+    border-radius: 22px;
+    background: rgba(15, 36, 30, 0.88);
+    backdrop-filter: blur(20px);
+    color: #f4faf7;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 18px 36px -14px rgba(12, 34, 28, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .d3-live-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: #5ee6b3;
+    box-shadow: 0 0 12px #5ee6b3;
+    flex: none;
+  }
+  .d3-live-copy { flex: 1; min-width: 0; }
+  .d3-live-copy strong { display: block; font-size: 13.5px; }
+  .d3-live-copy span { font-size: 11.5px; color: rgba(230, 245, 239, 0.75); }
+  .d3-live-badge {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(94, 230, 179, 0.18);
+    color: #8df5cb;
+    font-weight: 700;
+  }
+
+  /* Spatial Hero Card Stack (Interactive Deck!) */
+  .d3-deck-tabs {
+    display: flex;
+    gap: 6px;
+    padding: 0 18px 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .d3-deck-tabs::-webkit-scrollbar { display: none; }
+  .d3-chip {
+    flex: none;
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    background: rgba(255, 255, 255, 0.52);
+    backdrop-filter: blur(12px);
+    color: #365048;
+    font-size: 11.5px;
+    font-weight: 650;
+    transition: all 180ms ease;
+  }
+  .d3-chip.active {
+    background: #12362b;
+    color: #f4faf7;
+    border-color: #12362b;
+    box-shadow: 0 8px 20px -8px rgba(18, 54, 43, 0.5);
+  }
+
+  .d3-stage-card {
+    margin: 0 18px 14px;
+    border-radius: 28px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.88);
+    box-shadow:
+      0 20px 44px -18px rgba(18, 54, 43, 0.18),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+  .d3-stage-media {
+    height: 204px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px;
+  }
+  .d3-stage-media.fit-bg {
+    background: linear-gradient(145deg, #1b4d42 0%, #2c6d5f 55%, #8ec5b5 100%);
+    color: #f5fbf8;
+  }
+  .d3-stage-media.travel-bg {
+    background: linear-gradient(145deg, #1a3a52 0%, #2f657a 55%, #9ec9cc 100%);
+    color: #f4f9fc;
+  }
+  .d3-stage-media.shop-bg {
+    background: linear-gradient(145deg, #6e4522 0%, #a96d36 55%, #e8c796 100%);
+    color: #fffaf2;
+  }
+  .d3-stage-media.sos-bg {
+    background: linear-gradient(145deg, #8b2820 0%, #c44332 60%, #ee957c 100%);
+    color: #fff8f6;
+  }
+  .d3-media-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.28;
+    mix-blend-mode: soft-light;
+    pointer-events: none;
+  }
+  .d3-media-top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .d3-glass-tag {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    font-size: 11px;
+    font-weight: 650;
+  }
+  .d3-media-bottom {
+    position: relative;
+    z-index: 2;
+  }
+  .d3-media-bottom h4 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .d3-media-bottom p {
+    margin: 0;
+    font-size: 12.5px;
+    opacity: 0.9;
+    line-height: 1.5;
+  }
+
+  .d3-stage-body {
+    padding: 15px 16px 16px;
+    display: grid;
+    gap: 10px;
+  }
+  .d3-stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .d3-stat-cell {
+    padding: 10px 8px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(18, 54, 43, 0.06);
+    text-align: center;
+  }
+  .d3-stat-cell strong {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    color: #0f2c23;
+  }
+  .d3-stat-cell small { font-size: 10.5px; color: #546d65; }
+  .d3-cta {
+    min-height: 46px;
+    border: 0;
+    border-radius: 16px;
+    background: #12362b;
+    color: #f4faf7;
+    font-size: 13.5px;
+    font-weight: 650;
+    box-shadow: 0 10px 22px -10px rgba(18, 54, 43, 0.55);
+  }
+
+  /* Quick Glass Bento Row */
+  .d3-mini-row {
+    margin: 0 18px 98px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .d3-mini-card {
+    padding: 13px 14px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.64);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    text-align: left;
+    color: #12211d;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .d3-mini-card strong { font-size: 13.5px; }
+  .d3-mini-card small { font-size: 11px; color: #516a62; line-height: 1.45; }
+
+  /* Floating Liquid Glass Dock */
+  .d3-float-dock {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 14px;
+    padding: 7px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(22px);
+    border: 1px solid rgba(255, 255, 255, 0.92);
+    box-shadow: 0 16px 36px -12px rgba(15, 48, 38, 0.25);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    z-index: 25;
+  }
+  .d3-float-dock button {
+    min-height: 44px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #4a635b;
+    font-size: 11.5px;
+    font-weight: 650;
+  }
+  .d3-float-dock button.active {
+    background: #12362b;
+    color: #f5fbf8;
+  }
+
+  /* Shared In-Phone Modal Sheet (for 27-tool drawer or SOS card preview) */
+  .phone-sheet {
+    position: absolute;
+    inset: 0;
+    z-index: 35;
+    background: rgba(12, 14, 13, 0.56);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: flex-end;
+    padding: 12px;
+  }
+  .phone-sheet.open { display: flex; }
+  .phone-sheet-card {
+    width: 100%;
+    max-height: 82%;
+    overflow-y: auto;
+    border-radius: 24px;
+    padding: 18px;
+    background: #faf6ee;
+    color: #161512;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.28);
+  }
+  .phone-sheet-card.dark {
+    background: #151817;
+    color: #f4f2ec;
+    border: 1px solid #2d3230;
+  }
+  .phone-sheet-card.sos-big {
+    background: #c83e2b;
+    color: #fffdf8;
+  }
+  .sheet-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .sheet-head strong { font-size: 16px; }
+  .sheet-close {
+    border: 1px solid currentColor;
+    background: transparent;
+    color: inherit;
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    opacity: 0.85;
+  }
+  .sheet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .sheet-tile {
+    padding: 10px 11px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.72);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .phone-sheet-card.dark .sheet-tile {
+    background: #202422;
+    border-color: rgba(255, 255, 255, 0.1);
+    color: #efede6;
+  }
+  .sos-phrase {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.45;
+    margin: 12px 0 16px;
+  }
+</style>
+</head>
+<body>
+
+<header class="gallery-top">
+  <div class="gallery-title-group">
+    <div class="gallery-kicker"><i></i>HUASHU-DESIGN THREE-DIRECTION BREAKTHROUGH · 智能无碍行</div>
+    <h1>彻底推翻九宫格：三套破局高审美方向</h1>
+    <p>每一台手机都是可点击交互的真实结构原型（均保留你的三维试配、无障碍出行、买辅具与全部 27 项工具）。先在下面点一点、滑一滑，选出最戳你审美的方向，我再把完整 React 工程按它重构。</p>
+  </div>
+  <div class="gallery-modes" role="group" aria-label="视图切换">
+    <button type="button" class="active" data-view="all">三版并排对比</button>
+    <button type="button" data-view="d1">单看 01 行旅册</button>
+    <button type="button" data-view="d2">单看 02 器物盘</button>
+    <button type="button" data-view="d3">单看 03 柔光境</button>
+  </div>
+</header>
+
+<main class="stage" id="stage">
+
+  <!-- ==================== DIRECTION 01 ==================== -->
+  <section class="dir-col" data-dir="d1">
+    <div class="dir-card-head">
+      <div class="dir-meta-row">
+        <span class="dir-num">DIRECTION 01 · 东方出版 × 建筑测绘</span>
+        <div class="dir-swatches">
+          <span style="background:#f3eee4"></span>
+          <span style="background:#161512"></span>
+          <span style="background:#c83e2b"></span>
+        </div>
+      </div>
+      <h2>行旅册 · 建筑测绘与水墨行记</h2>
+      <p>灵感取自你收藏的小红书极简杂志/建筑测绘与「拾穗」美学：蚀刻校园建筑图版 + 朱砂焦点印章 + 实体行程车票 + 书脊索引抽屉，零九宫格味。</p>
+    </div>
+
+    <div class="phone-bezel">
+      <div class="phone-screen d1-screen" id="phone-d1">
+        <div class="phone-notch"></div>
+        <div class="phone-scroll">
+          <div class="d1-top-bar">
+            <span>NO.062 · SMART ACCESSIBLE</span>
+            <span class="d1-seal" title="智能无碍行">无碍</span>
+          </div>
+
+          <div class="d1-hero">
+            <div class="d1-hero-grid">
+              <div>
+                <h3>把每一程障碍，<br/>画成<em>清清楚楚</em>的尺。</h3>
+                <p class="d1-hero-sub">三维量身 · 携具出行 · 读懂辅具，一切回到真实尺寸。</p>
+              </div>
+              <div class="d1-vert-stamp">无碍行旅志</div>
+            </div>
+          </div>
+
+          <!-- Etched Architectural Plate + Blueprint Ruler -->
+          <div class="d1-plate">
+            <div class="d1-plate-visual">
+              <img src="/images/seu-sipailou-fountain.jpg" alt="四牌楼礼堂建筑测绘底图" />
+              <div class="d1-red-focus"></div>
+              <span class="d1-crosshair" style="top:8px;left:10px;">+</span>
+              <span class="d1-crosshair" style="top:8px;right:10px;">+</span>
+              <div class="d1-plate-caption">
+                <strong id="d1-plate-title">三维量身 · 轮椅坐姿测绘</strong>
+                <span id="d1-plate-meta">SEU SIPAILOU · KNEE 86.8° · FOOTREST 0.01MM</span>
+              </div>
+            </div>
+            <div class="d1-ruler">
+              <div class="d1-ruler-cell">
+                <small>座宽建议</small>
+                <b id="d1-w">42.0 cm</b>
+              </div>
+              <div class="d1-ruler-cell">
+                <small>通过门宽</small>
+                <b>≥ 72 cm</b>
+              </div>
+              <div class="d1-ruler-cell">
+                <small>电池核对</small>
+                <b class="warn">240 Wh</b>
+              </div>
+            </div>
+          </div>
+
+          <div class="d1-section-head">
+            <h4>此刻出行车票</h4>
+            <button type="button" onclick="openSheet('d1-sos')">亮出大字求助印</button>
+          </div>
+
+          <!-- Tangible Travel Ticket -->
+          <div class="d1-ticket">
+            <div class="d1-route">
+              <strong>南京南</strong>
+              <div class="d1-route-arc">
+                <span>高铁 · 携带折叠电动轮椅</span>
+                <div class="d1-route-line"></div>
+              </div>
+              <strong>上海虹桥</strong>
+            </div>
+            <div class="d1-step-pills">
+              <span>站内预约已记</span>
+              <span>电池铭牌已核</span>
+              <span class="todo">待确认：换乘直梯口</span>
+            </div>
+            <div class="d1-action-strip">
+              <button type="button" class="d1-btn-ink" onclick="toggleD1Pose()">切换站姿 / 轮椅坐姿</button>
+              <button type="button" class="d1-btn-paper" onclick="openSheet('d1-index')">翻开全部 27 项索引</button>
+            </div>
+          </div>
+
+          <!-- Editorial Index (replaces 6 stacked icon grids) -->
+          <div class="d1-index-list">
+            <button type="button" class="d1-index-row" onclick="openSheet('d1-index')">
+              <span class="d1-index-roman">壹</span>
+              <span><strong>辅具与三维试配</strong><small>三维试配 · 买辅具解读 · 辅具专业服务</small></span>
+              <span class="d1-index-count">04</span>
+            </button>
+            <button type="button" class="d1-index-row" onclick="openSheet('d1-index')">
+              <span class="d1-index-roman">贰</span>
+              <span><strong>阅读、听觉与沟通</strong><small>看图读字 · 放大镜 · 手势识别 · 文字助手</small></span>
+              <span class="d1-index-count">06</span>
+            </button>
+            <button type="button" class="d1-index-row" onclick="openSheet('d1-index')">
+              <span class="d1-index-roman">叁</span>
+              <span><strong>生活、学习与办事</strong><small>就医协助 · 学习支持中心 · 居家联动</small></span>
+              <span class="d1-index-count">12</span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="d1-dock">
+          <button type="button" class="active">行旅</button>
+          <button type="button" onclick="toggleD1Pose()">试配</button>
+          <button type="button" onclick="openSheet('d1-index')">全册</button>
+          <button type="button" onclick="openSheet('d1-sos')">求助印</button>
+        </nav>
+
+        <!-- D1 Sheets -->
+        <div class="phone-sheet" id="d1-index" onclick="closeOnBackdrop(event)">
+          <div class="phone-sheet-card">
+            <div class="sheet-head">
+              <strong style="font-family:var(--font-serif)">全册工具索引（27 项）</strong>
+              <button type="button" class="sheet-close" onclick="closeSheet('d1-index')">合上</button>
+            </div>
+            <div class="sheet-grid">
+              <div class="sheet-tile">三维试配</div><div class="sheet-tile">买辅具 · AI解读</div>
+              <div class="sheet-tile">出行查询</div><div class="sheet-tile">辅具专业服务</div>
+              <div class="sheet-tile">看图读字</div><div class="sheet-tile">放大镜</div>
+              <div class="sheet-tile">颜色与明暗</div><div class="sheet-tile">打字沟通卡</div>
+              <div class="sheet-tile">基础手势</div><div class="sheet-tile">文字助手</div>
+              <div class="sheet-tile">就医协助</div><div class="sheet-tile">学习支持中心</div>
+              <div class="sheet-tile">地图与设施</div><div class="sheet-tile">离线随身包</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-sheet" id="d1-sos" onclick="closeOnBackdrop(event)">
+          <div class="phone-sheet-card sos-big">
+            <div class="sheet-head">
+              <strong>现场大字求助卡</strong>
+              <button type="button" class="sheet-close" onclick="closeSheet('d1-sos')">收起</button>
+            </div>
+            <p class="sos-phrase">「您好，我使用折叠轮椅，请帮我指引无障碍直梯或站台重点旅客通道。」</p>
+            <div style="font-size:12px;opacity:.9;">随身设备：锂电池 240Wh 可拆卸 · 12306 预约已备</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DIRECTION 02 ==================== -->
+  <section class="dir-col" data-dir="d2">
+    <div class="dir-card-head">
+      <div class="dir-meta-row">
+        <span class="dir-num">DIRECTION 02 · BRAUN × TE 硬件器物风</span>
+        <div class="dir-swatches">
+          <span style="background:#e9e7e1"></span>
+          <span style="background:#141716"></span>
+          <span style="background:#e85a1b"></span>
+        </div>
+      </div>
+      <h2>器物盘 · 精密拟物随身仪表</h2>
+      <p>App Store Awards「签名物件」范式：把软件做成一件可拨动的随身硬件遥控器——凹陷 OLED 数据屏 + 实体旋钮拨盘 + 国际安全橙键，和未来华为穿戴/硬件联动天作之合。</p>
+    </div>
+
+    <div class="phone-bezel">
+      <div class="phone-screen d2-screen" id="phone-d2">
+        <div class="phone-notch"></div>
+        <div class="phone-scroll">
+          <div class="d2-bezel-top">
+            <span class="d2-model-tag"><i class="d2-led"></i>WUAX-01 INSTRUMENT</span>
+            <span class="d2-hw-pill">LINK READY</span>
+          </div>
+
+          <!-- Recessed OLED Screen -->
+          <div class="d2-oled">
+            <div class="d2-oled-head">
+              <span id="d2-screen-code">MODE 01 · 3D FIT ENGINE</span>
+              <b>LIVE</b>
+            </div>
+            <div class="d2-oled-main">
+              <div>
+                <h3 class="d2-oled-title" id="d2-title">三维量身试配</h3>
+                <div class="d2-oled-big-num" id="d2-num">42<small>cm 座宽</small></div>
+                <p class="d2-oled-desc" id="d2-desc">轮椅坐姿已对齐脚踏面，膝角 86.8°，可直接核对门宽与高铁通道。</p>
+              </div>
+              <div class="d2-wireframe" aria-hidden="true">
+                <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                  <circle cx="36" cy="14" r="6" stroke="#ff6b2b" stroke-width="2"/>
+                  <path d="M36 22v18l14 4v14" stroke="#f3f1eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M24 38h20" stroke="#8b948f" stroke-width="1.6" stroke-dasharray="3 3"/>
+                  <circle cx="30" cy="52" r="11" stroke="#ff6b2b" stroke-width="2"/>
+                  <circle cx="30" cy="52" r="3" fill="#ff6b2b"/>
+                  <circle cx="52" cy="59" r="4" stroke="#8b948f" stroke-width="1.8"/>
+                </svg>
+              </div>
+            </div>
+            <div class="d2-oled-metrics">
+              <div><small>DOOR CLEAR</small><strong id="d2-m1">72 cm</strong></div>
+              <div><small>BATTERY</small><strong id="d2-m2">240 Wh</strong></div>
+              <div><small>STATUS</small><strong id="d2-m3">RAIL OK</strong></div>
+            </div>
+          </div>
+
+          <!-- SIGNATURE OBJECT: Physical Tactile Rotary Mode Dial -->
+          <div class="d2-deck">
+            <div class="d2-dial-layout">
+              <div class="d2-dial-wrap">
+                <div class="d2-dial-ring" id="d2-ring" style="--dial-arc:90deg">
+                  <div class="d2-dial-ring-inner"></div>
+                </div>
+                <button type="button" class="d2-knob" id="d2-knob" aria-label="拨动切换核心模式" onclick="nextD2Mode()">
+                  <span class="d2-knob-cap" id="d2-knob-cap">01</span>
+                </button>
+              </div>
+              <div class="d2-mode-keys">
+                <button type="button" class="d2-key active" data-mode="0" onclick="setD2Mode(0)"><span>三维试配</span><i></i></button>
+                <button type="button" class="d2-key" data-mode="1" onclick="setD2Mode(1)"><span>出行合规</span><i></i></button>
+                <button type="button" class="d2-key" data-mode="2" onclick="setD2Mode(2)"><span>AI 读辅具</span><i></i></button>
+                <button type="button" class="d2-key" data-mode="3" onclick="setD2Mode(3)"><span>居家与学习</span><i></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Real interactive physical dimension slider -->
+          <div class="d2-slider-box">
+            <div class="d2-slider-row">
+              <span>实时调节座宽（联动上方仪表）</span>
+              <span id="d2-seat-val">42 cm</span>
+            </div>
+            <input type="range" min="36" max="54" value="42" oninput="updateD2Seat(this.value)" />
+          </div>
+
+          <!-- Physical Tactile Key Pads -->
+          <div class="d2-pad-grid">
+            <button type="button" class="d2-pad" onclick="openSheet('d2-tools')">
+              <small>MODULES · 27</small>
+              <strong>全部辅助模块</strong>
+            </button>
+            <button type="button" class="d2-pad sos" onclick="openSheet('d2-sos')">
+              <small>PRIORITY KEY</small>
+              <strong>大字求助 / 呼救</strong>
+            </button>
+          </div>
+        </div>
+
+        <div class="phone-sheet" id="d2-tools" onclick="closeOnBackdrop(event)">
+          <div class="phone-sheet-card dark">
+            <div class="sheet-head">
+              <strong style="font-family:var(--font-mono)">ALL 27 MODULES</strong>
+              <button type="button" class="sheet-close" onclick="closeSheet('d2-tools')">CLOSE</button>
+            </div>
+            <div class="sheet-grid">
+              <div class="sheet-tile">01 三维试配</div><div class="sheet-tile">02 买辅具 AI</div>
+              <div class="sheet-tile">03 出行查询</div><div class="sheet-tile">04 辅具服务</div>
+              <div class="sheet-tile">05 看图读字</div><div class="sheet-tile">06 放大镜</div>
+              <div class="sheet-tile">07 基础手势</div><div class="sheet-tile">08 打字沟通</div>
+              <div class="sheet-tile">09 就医协助</div><div class="sheet-tile">10 居家联动</div>
+              <div class="sheet-tile">11 学习支持</div><div class="sheet-tile">12 离线随身包</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-sheet" id="d2-sos" onclick="closeOnBackdrop(event)">
+          <div class="phone-sheet-card sos-big" style="background:#e85a1b">
+            <div class="sheet-head">
+              <strong style="font-family:var(--font-mono)">SOS · HIGH CONTRAST</strong>
+              <button type="button" class="sheet-close" onclick="closeSheet('d2-sos')">ESC</button>
+            </div>
+            <p class="sos-phrase">「请帮我联系无障碍通道工作人员，我使用电动轮椅。」</p>
+            <div style="font-family:var(--font-mono);font-size:12px;">BATTERY 240Wh · WEIGHT 19.5KG</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DIRECTION 03 ==================== -->
+  <section class="dir-col" data-dir="d3">
+    <div class="dir-card-head">
+      <div class="dir-meta-row">
+        <span class="dir-num">DIRECTION 03 · 液态柔光 × 空间场景</span>
+        <div class="dir-swatches">
+          <span style="background:#c4ebe0"></span>
+          <span style="background:#f6dec0"></span>
+          <span style="background:#12362b"></span>
+        </div>
+      </div>
+      <h2>柔光境 · 液态玻璃与实况胶囊</h2>
+      <p>小红书 2026 高赞独立 App × HarmonyOS NEXT 实况窗范式：呼吸感弥散极光底 + 顶部深色实况胶囊 + 沉浸大场景卡 + 悬浮液态玻璃底岛。</p>
+    </div>
+
+    <div class="phone-bezel">
+      <div class="phone-screen d3-screen" id="phone-d3">
+        <div class="phone-notch"></div>
+        <div class="phone-scroll">
+          <div class="d3-top">
+            <div class="d3-greeting">
+              <small>周六上午 · 南京</small>
+              <h3>今天去哪里？</h3>
+            </div>
+            <button type="button" class="d3-avatar-pill" onclick="openSheet('d3-tools')">27 项工具</button>
+          </div>
+
+          <!-- HarmonyOS-Style Live View Capsule -->
+          <div class="d3-live-pill">
+            <span class="d3-live-dot"></span>
+            <div class="d3-live-copy">
+              <strong>高铁无碍准备 · 2 / 18 项就绪</strong>
+              <span>还需补充出发站与电池类型以解锁全清单</span>
+            </div>
+            <span class="d3-live-badge">LIVE</span>
+          </div>
+
+          <!-- Scene Switcher Chips -->
+          <div class="d3-deck-tabs">
+            <button type="button" class="d3-chip active" onclick="setD3Scene(0, this)">三维试配室</button>
+            <button type="button" class="d3-chip" onclick="setD3Scene(1, this)">无碍出行</button>
+            <button type="button" class="d3-chip" onclick="setD3Scene(2, this)">AI 读辅具</button>
+            <button type="button" class="d3-chip" onclick="setD3Scene(3, this)">紧急沟通牌</button>
+          </div>
+
+          <!-- Immersive Spatial Glass Card -->
+          <article class="d3-stage-card">
+            <div class="d3-stage-media fit-bg" id="d3-media">
+              <img class="d3-media-photo" src="/images/seu-sipailou-fountain.jpg" alt="" />
+              <div class="d3-media-top">
+                <span class="d3-glass-tag" id="d3-tag">3D 量身空间</span>
+                <span class="d3-glass-tag">实时旋转</span>
+              </div>
+              <div class="d3-media-bottom">
+                <h4 id="d3-card-title">三维量身试配</h4>
+                <p id="d3-card-desc">在真实比例中切换站姿与轮椅坐姿，提前看见座宽、脚踏与门框余量。</p>
+              </div>
+            </div>
+            <div class="d3-stage-body">
+              <div class="d3-stat-row">
+                <div class="d3-stat-cell"><strong id="d3-s1">86.8°</strong><small id="d3-l1">坐姿膝角</small></div>
+                <div class="d3-stat-cell"><strong id="d3-s2">42 cm</strong><small id="d3-l2">推荐座宽</small></div>
+                <div class="d3-stat-cell"><strong id="d3-s3">&lt;0.01mm</strong><small id="d3-l3">脚踏贴合</small></div>
+              </div>
+              <button type="button" class="d3-cta" id="d3-cta" onclick="cycleD3Scene()">进入三维试配空间</button>
+            </div>
+          </article>
+
+          <div class="d3-mini-row">
+            <button type="button" class="d3-mini-card" onclick="openSheet('d3-tools')">
+              <strong>看图读字 · 放大镜</strong>
+              <small>拍照识字、色彩亮度感知与基础手势</small>
+            </button>
+            <button type="button" class="d3-mini-card" onclick="openSheet('d3-tools')">
+              <strong>就医 · 学习 · 居家</strong>
+              <small>26 条真实服务渠道与 18 项学习资源</small>
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating Liquid Glass Dock -->
+        <nav class="d3-float-dock">
+          <button type="button" class="active">此刻</button>
+          <button type="button" onclick="setD3Scene(1)">出行</button>
+          <button type="button" onclick="openSheet('d3-tools')">工具</button>
+          <button type="button" onclick="openSheet('d3-sos')">求助</button>
+        </nav>
+
+        <div class="phone-sheet" id="d3-tools" onclick="closeOnBackdrop(event)">
+          <div class="phone-sheet-card" style="background:rgba(247,251,249,0.96)">
+            <div class="sheet-head">
+              <strong>全部 27 项无障碍能力</strong>
+              <button type="button" class="sheet-close" onclick="closeSheet('d3-tools')">完成</button>
+            </div>
+            <div class="sheet-grid">
+              <div class="sheet-tile">三维试配</div><div class="sheet-tile">买辅具 AI 解读</div>
+              <div class="sheet-tile">出行查询</div><div class="sheet-tile">辅具专业服务</div>
+              <div class="sheet-tile">看图读字</div><div class="sheet-tile">放大镜</div>
+              <div class="sheet-tile">颜色与明暗</div><div class="sheet-tile">打字沟通卡</div>
+              <div class="sheet-tile">基础手势</div><div class="sheet-tile">就医协助</div>
+              <div class="sheet-tile">居家联动</div><div class="sheet-tile">学习支持中心</div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-sheet" id="d3-sos" onclick="closeOnBackdrop(event)">
+          <div class="phone-sheet-card sos-big" style="background:#b9362b">
+            <div class="sheet-head">
+              <strong>现场大字沟通牌</strong>
+              <button type="button" class="sheet-close" onclick="closeSheet('d3-sos')">收起</button>
+            </div>
+            <p class="sos-phrase">「您好，我需要无障碍通行协助，可以帮我指引电梯位置吗？」</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // Top view switcher
+  document.querySelectorAll('.gallery-modes button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.gallery-modes button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const v = btn.dataset.view;
+      const stage = document.getElementById('stage');
+      if (v === 'all') {
+        stage.classList.remove('focus-mode');
+        document.querySelectorAll('.dir-col').forEach(c => c.classList.remove('is-focused'));
+      } else {
+        stage.classList.add('focus-mode');
+        document.querySelectorAll('.dir-col').forEach(c => c.classList.toggle('is-focused', c.dataset.dir === v));
+      }
+    });
+  });
+
+  // D1 Pose toggle
+  let d1Seated = true;
+  function toggleD1Pose() {
+    d1Seated = !d1Seated;
+    document.getElementById('d1-plate-title').textContent = d1Seated ? '三维量身 · 轮椅坐姿测绘' : '三维量身 · 无辅具站姿测绘';
+    document.getElementById('d1-plate-meta').textContent = d1Seated ? 'SEU SIPAILOU · KNEE 86.8° · FOOTREST 0.01MM' : 'SEU SIPAILOU · KNEE 0.00° · GROUND 0.01MM';
+    document.getElementById('d1-w').textContent = d1Seated ? '42.0 cm' : '172.0 cm';
+  }
+
+  // D2 Rotary Dial state
+  const d2Modes = [
+    { code: 'MODE 01 · 3D FIT ENGINE', title: '三维量身试配', num: '42', unit: 'cm 座宽', desc: '轮椅坐姿已对齐脚踏面，膝角 86.8°，可直接核对门宽与高铁通道。', m1: '72 cm', m2: '240 Wh', m3: 'RAIL OK', deg: 0, arc: '90deg' },
+    { code: 'MODE 02 · TRANSIT CHECK', title: '高铁 / 航班合规', num: '18', unit: '项清单', desc: '依据官方公开条款核对尺寸、重量与锂电池容量，缺口项实时标注。', m1: '12306', m2: '≤300Wh', m3: '5 GAPS', deg: 90, arc: '180deg' },
+    { code: 'MODE 03 · SPEC READER', title: 'AI 读懂辅具参数', num: '03', unit: '处冲突', desc: '直接粘贴详情文字或说明书照片，自动拆出净重、折后尺寸与风险提示。', m1: 'LOCAL AI', m2: 'QUOTED', m3: 'VERIFY', deg: 180, arc: '270deg' },
+    { code: 'MODE 04 · HOME & STUDY', title: '居家联动与学习', num: '26', unit: '条渠道', desc: '就医需求卡、居家通道提醒与 18 项学习支持资源，离线随身可用。', m1: '26 CH', m2: '18 EDU', m3: 'OFFLINE', deg: 270, arc: '360deg' }
+  ];
+  let d2Current = 0;
+  function setD2Mode(idx) {
+    d2Current = idx;
+    const m = d2Modes[idx];
+    document.getElementById('d2-screen-code').textContent = m.code;
+    document.getElementById('d2-title').textContent = m.title;
+    document.getElementById('d2-num').innerHTML = `${m.num}<small>${m.unit}</small>`;
+    document.getElementById('d2-desc').textContent = m.desc;
+    document.getElementById('d2-m1').textContent = m.m1;
+    document.getElementById('d2-m2').textContent = m.m2;
+    document.getElementById('d2-m3').textContent = m.m3;
+    document.getElementById('d2-knob').style.transform = `rotate(${m.deg}deg)`;
+    document.getElementById('d2-knob-cap').textContent = `0${idx + 1}`;
+    document.getElementById('d2-knob-cap').style.transform = `rotate(${-m.deg}deg)`;
+    document.getElementById('d2-ring').style.setProperty('--dial-arc', m.arc);
+    document.querySelectorAll('.d2-key').forEach((k, i) => k.classList.toggle('active', i === idx));
+  }
+  function nextD2Mode() { setD2Mode((d2Current + 1) % d2Modes.length); }
+  function updateD2Seat(val) {
+    document.getElementById('d2-seat-val').textContent = `${val} cm`;
+    if (d2Current === 0) {
+      document.getElementById('d2-num').innerHTML = `${val}<small>cm 座宽</small>`;
+      document.getElementById('d2-m1').textContent = `${Number(val) + 30} cm`;
+    }
+  }
+
+  // D3 Spatial Scene Switcher
+  const d3Scenes = [
+    { cls: 'fit-bg', tag: '3D 量身空间', title: '三维量身试配', desc: '在真实比例中切换站姿与轮椅坐姿，提前看见座宽、脚踏与门框余量。', s1: '86.8°', l1: '坐姿膝角', s2: '42 cm', l2: '推荐座宽', s3: '<0.01mm', l3: '脚踏贴合', cta: '进入三维试配空间' },
+    { cls: 'travel-bg', tag: '实时行程胶囊', title: '高铁与航班无碍行', desc: '把 12306、航司轮椅与锂电池要求排成一屏分阶段行动清单。', s1: '18 项', l1: '完整行动', s2: '240 Wh', l2: '电池限值', s3: '5 阶段', l3: '站内衔接', cta: '查看本次出行清单' },
+    { cls: 'shop-bg', tag: '事实核对报告', title: 'AI 帮你读懂辅具', desc: '丢进详情截图或商家回复，标出夸大宣传、冲突参数与居家通过风险。', s1: '端侧 AI', l1: '隐私不上传', s2: '原文定位', l2: '逐项核对', s3: '多款对比', l3: '候选清单', cta: '开始解读一款辅具' },
+    { cls: 'sos-bg', tag: '高对比现场卡', title: '大字求助与限时协作', desc: '在车站、医院一键亮出大字沟通卡，或将限时位置与需求分享给家人。', s1: '7:1+', l1: '高对比度', s2: '大字朗读', l2: '一键播报', s3: '限时撤销', l3: '隐私可控', cta: '立即打开现场求助卡' }
+  ];
+  let d3Current = 0;
+  function setD3Scene(idx, btnEl) {
+    d3Current = idx;
+    const s = d3Scenes[idx];
+    const media = document.getElementById('d3-media');
+    media.className = 'd3-stage-media ' + s.cls;
+    document.getElementById('d3-tag').textContent = s.tag;
+    document.getElementById('d3-card-title').textContent = s.title;
+    document.getElementById('d3-card-desc').textContent = s.desc;
+    document.getElementById('d3-s1').textContent = s.s1;
+    document.getElementById('d3-l1').textContent = s.l1;
+    document.getElementById('d3-s2').textContent = s.s2;
+    document.getElementById('d3-l2').textContent = s.l2;
+    document.getElementById('d3-s3').textContent = s.s3;
+    document.getElementById('d3-l3').textContent = s.l3;
+    document.getElementById('d3-cta').textContent = s.cta;
+    document.querySelectorAll('.d3-chip').forEach((c, i) => c.classList.toggle('active', i === idx));
+  }
+  function cycleD3Scene() {
+    if (d3Current === 3) { openSheet('d3-sos'); return; }
+    setD3Scene((d3Current + 1) % d3Scenes.length);
+  }
+
+  function openSheet(id) { document.getElementById(id)?.classList.add('open'); }
+  function closeSheet(id) { document.getElementById(id)?.classList.remove('open'); }
+  function closeOnBackdrop(e) { if (e.target.classList.contains('phone-sheet')) e.target.classList.remove('open'); }
+</script>
+</body>
+</html>

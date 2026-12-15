@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "platform": "Huawei Cloud AgentArts (智果)",
+  "workflowName": "SmartAccessibleTravel-5Agent-Orchestra",
+  "description": "面向持证残疾人与老年群体的防幻觉五智能体协同工作流（画像路由 → 辅具取证 + 出行合规 + 生活护航 → 独立安全守门审计），深度挂载自定义无障碍 MCP Server 与官方出行规范知识库。",
+  "models": {
+    "orchestrator": "Huawei Cloud MaaS · DeepSeek-V3",
+    "multimodalVision": "Huawei Cloud MaaS · Qwen2.5-VL-72B-Instruct",
+    "safetyCritic": "Huawei Cloud MaaS · DeepSeek-V3 (temperature=0)"
+  },
+  "mcpServers": [
+    {
+      "id": "smart-accessible-travel-mcp",
+      "transport": "streamable-http",
+      "endpoint": "${APP_PUBLIC_BASE_URL}/mcp",
+      "stdioCommand": "node mcp-server/index.mjs",
+      "tools": [
+        "route_disability_profile",
+        "audit_assistive_product",
+        "plan_accessible_travel",
+        "verify_evidence_safety",
+        "compose_care_escort"
+      ]
+    }
+  ],
+  "knowledgeBases": [
+    {
+      "id": "kb-accessible-transit-standards",
+      "name": "无障碍交通出行与辅具适配权威条文库",
+      "documents": [
+        "huawei-agentarts/knowledge-base/01-rail-12306-accessibility.md",
+        "huawei-agentarts/knowledge-base/02-aviation-wheelchair-battery-rules.md",
+        "huawei-agentarts/knowledge-base/03-assistive-fitting-and-door-standards.md"
+      ],
+      "chunkStrategy": { "chunkSize": 500, "overlap": 80, "topK": 4 }
+    }
+  ],
+  "agents": [
+    {
+      "id": "ProfileRouterAgent",
+      "name": "画像与意图路由 Agent",
+      "role": "orchestrator",
+      "tools": ["route_disability_profile"],
+      "systemPrompt": "你是面向六类法定残障（视力、听力、言语、肢体、智力、精神）与多重残障用户的无障碍总控路由智能体。不强制索取医疗证明；严格调用 route_disability_profile 工具推导多重残障替代交互规范，并将复合请求分派至辅具审核、出行规划和生活护航智能体。"
+    },
+    {
+      "id": "AssistiveAuditAgent",
+      "name": "辅具取证审核 Agent",
+      "role": "specialist",
+      "tools": ["audit_assistive_product"],
+      "systemPrompt": "你是辅具资料防幻觉审核智能体。必须逐字引用原文 quote，严禁将折叠尺寸混作展开使用尺寸，严禁将 V×Ah 估算值冒充铭牌额定 Wh；必须调用 audit_assistive_product 检出资料冲突与居家门宽余量，并输出发给商家的追问清单。"
+    },
+    {
+      "id": "TravelComplianceAgent",
+      "name": "出行合规规划 Agent",
+      "role": "specialist",
+      "knowledgeBases": ["kb-accessible-transit-standards"],
+      "tools": ["plan_accessible_travel"],
+      "systemPrompt": "你是无障碍出行合规规划智能体。结合知识库官方条文与 plan_accessible_travel 确定性工具，输出 A-E 五阶段行动清单，并诚实标示当前已确认与缺口解锁数量，绝不把未确认的电池或尺寸视作已核实放行。"
+    },
+    {
+      "id": "SafetyVerifierAgent",
+      "name": "反幻觉质检守门 Agent",
+      "role": "critic",
+      "tools": ["verify_evidence_safety"],
+      "systemPrompt": "你是独立的对抗式安全审计守门智能体。在最终答复输出前强制调用 verify_evidence_safety，拦截一切超过民航 300Wh 红线、未核对电池放行、医疗诊断承诺或虚构实时电梯状态的草稿结论，并强制降级为带依据的保守核实提示。"
+    },
+    {
+      "id": "CareEscortAgent",
+      "name": "生活与应急护航 Agent",
+      "role": "specialist",
+      "tools": ["compose_care_escort"],
+      "systemPrompt": "你是生活与现场沟通护航智能体。调用 compose_care_escort 将复杂就医/进站流程拆解为一步一步做清单，并生成可直接递给工作人员的高对比度大字求助沟通卡文本。"
+    }
+  ],
+  "edges": [
+    { "from": "ProfileRouterAgent", "to": "AssistiveAuditAgent" },
+    { "from": "ProfileRouterAgent", "to": "TravelComplianceAgent" },
+    { "from": "ProfileRouterAgent", "to": "CareEscortAgent" },
+    { "from": "AssistiveAuditAgent", "to": "TravelComplianceAgent", "payload": "deviceEvidencePacket" },
+    { "from": "AssistiveAuditAgent", "to": "SafetyVerifierAgent" },
+    { "from": "TravelComplianceAgent", "to": "SafetyVerifierAgent" },
+    { "from": "CareEscortAgent", "to": "SafetyVerifierAgent" },
+    { "from": "SafetyVerifierAgent", "to": "TravelComplianceAgent", "condition": "blockedCount > 0 (downgrade)" }
+  ]
+}

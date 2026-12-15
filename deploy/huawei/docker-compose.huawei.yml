@@ -1,0 +1,38 @@
+# Local & Huawei Cloud ECS Mirror Compose (App + MCP + PostgreSQL RDS Mirror + Redis DCS Mirror)
+services:
+  smart-travel-app:
+    build:
+      context: ../..
+      dockerfile: deploy/huawei/Dockerfile
+    container_name: smart-travel-huawei-app
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env.huawei
+    environment:
+      - PORT=8080
+      - HOST=0.0.0.0
+      - HUAWEI_CLOUD_REGION=${HUAWEI_CLOUD_REGION:-cn-north-4}
+    depends_on:
+      - rds-mirror
+      - redis-mirror
+    restart: unless-stopped
+
+  rds-mirror:
+    image: postgres:16-alpine
+    container_name: smart-travel-rds-mirror
+    environment:
+      POSTGRES_DB: smart_accessible_travel
+      POSTGRES_USER: sat_user
+      POSTGRES_PASSWORD: sat_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./sql/001_init_rds.sql:/docker-entrypoint-initdb.d/001_init_rds.sql:ro
+
+  redis-mirror:
+    image: redis:7-alpine
+    container_name: smart-travel-redis-mirror
+    ports:
+      - "6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]

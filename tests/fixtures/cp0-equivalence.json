@@ -1,0 +1,4049 @@
+{
+  "now": 1796083200000,
+  "entries": [
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 159,
+        "batteryCount": 1,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 159 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 159 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 160,
+        "batteryCount": 1,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 160 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 160 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 161,
+        "batteryCount": 1,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 161 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 161 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 299,
+        "batteryCount": 1,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 299 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 299 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 300,
+        "batteryCount": 1,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 300 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 300 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 301,
+        "batteryCount": 1,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 301 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "当前可拆锂电池 301 Wh 超出所选国航条件 300 Wh，不能按这组资料办理。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：拆下的单块锂电池不超过 300 Wh；当前每块 301 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "mobility-scooter",
+        "name": "Device mobility-scooter"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 159,
+        "batteryCount": 2,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 159 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 159 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "mobility-scooter",
+        "name": "Device mobility-scooter"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 160,
+        "batteryCount": 2,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 160 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 160 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "mobility-scooter",
+        "name": "Device mobility-scooter"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 161,
+        "batteryCount": 2,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 161 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "当前可拆锂电池 161 Wh 超出所选国航条件 160 Wh，不能按这组资料办理。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 161 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "mobility-scooter",
+        "name": "Device mobility-scooter"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 299,
+        "batteryCount": 2,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 299 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "当前可拆锂电池 299 Wh 超出所选国航条件 160 Wh，不能按这组资料办理。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 299 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "mobility-scooter",
+        "name": "Device mobility-scooter"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 300,
+        "batteryCount": 2,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 300 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "当前可拆锂电池 300 Wh 超出所选国航条件 160 Wh，不能按这组资料办理。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 300 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "mobility-scooter",
+        "name": "Device mobility-scooter"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 301,
+        "batteryCount": 2,
+        "removable": "yes",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 301 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "当前可拆锂电池 301 Wh 超出所选国航条件 160 Wh，不能按这组资料办理。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n所选国航条款：双电池驱动时每块锂电池不超过 160 Wh；当前每块 301 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "yes",
+        "lengthCm": 106,
+        "widthCm": 32,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：106 × 32 × 91 cm；重量：14 kg。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。",
+          "已填折叠尺寸通过所选国航条款尺寸比较；仍需确认可用存放位置。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "折叠尺寸满足时可申请客舱存放，否则托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：106 × 32 × 91 cm；重量：14 kg。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n已填折叠尺寸通过所选国航条款尺寸比较；仍需确认可用存放位置。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "yes",
+        "lengthCm": 106,
+        "widthCm": 33,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：106 × 33 × 91 cm；重量：14 kg。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。",
+          "已填折叠尺寸通过所选国航条款尺寸比较；仍需确认可用存放位置。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "折叠尺寸满足时可申请客舱存放，否则托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：106 × 33 × 91 cm；重量：14 kg。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n已填折叠尺寸通过所选国航条款尺寸比较；仍需确认可用存放位置。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "yes",
+        "lengthCm": 106,
+        "widthCm": 34,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：106 × 34 × 91 cm；重量：14 kg。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。",
+          "当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "客舱尺寸不符合；联系国航安排托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：106 × 34 × 91 cm；重量：14 kg。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "yes",
+        "lengthCm": 106,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "折叠尺寸满足时可申请客舱存放，否则托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "no",
+        "lengthCm": 106,
+        "widthCm": 32,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：106 × 32 × 91 cm；重量：14 kg。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。",
+          "当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "客舱尺寸不符合；联系国航安排托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：106 × 32 × 91 cm；重量：14 kg。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "no",
+        "lengthCm": 106,
+        "widthCm": 33,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：106 × 33 × 91 cm；重量：14 kg。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。",
+          "当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "客舱尺寸不符合；联系国航安排托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：106 × 33 × 91 cm；重量：14 kg。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "no",
+        "lengthCm": 106,
+        "widthCm": 34,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：106 × 34 × 91 cm；重量：14 kg。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。",
+          "当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "客舱尺寸不符合；联系国航安排托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：106 × 34 × 91 cm；重量：14 kg。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n当前尺寸或折叠状态不满足所选国航客舱条件；应联系航空公司安排托运。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "manual-wheelchair",
+        "name": "Device manual-wheelchair"
+      },
+      "spec": {
+        "batteryType": "none",
+        "folded": "no",
+        "lengthCm": 106,
+        "heightCm": 91,
+        "weightKg": 14,
+        "confirmed": {
+          "batteryType": true,
+          "folded": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。"
+        ],
+        "handling": "折叠尺寸满足时可申请客舱存放，否则托运",
+        "summary": "手动轮椅通常需安排托运；可折叠小型轮椅能否放入客舱须确认尺寸、存放位置及承运方许可。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n所选国航条款中的客舱折叠轮椅尺寸：33 × 91 × 106 cm，还需能安全放入行李架或前排座椅下；此数值不是通用托运上限。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高"
+        ]
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "walker",
+        "name": "Device walker"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 90,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：90 × 20 × 20 cm；重量：20 kg。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "大型设备需确认运输空间、承重和协助安排。不能直接按随身小件处理。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：90 × 20 × 20 cm；重量：20 kg。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "walker",
+        "name": "Device walker"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 91,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：91 × 20 × 20 cm；重量：20 kg。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：91 × 20 × 20 cm；重量：20 kg。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "walker",
+        "name": "Device walker"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 90,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：90 × 20 × 20 cm；重量：21 kg。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：90 × 20 × 20 cm；重量：21 kg。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "walker",
+        "name": "Device walker"
+      },
+      "spec": {
+        "batteryType": "none",
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高"
+        ]
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "rollator",
+        "name": "Device rollator"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 120,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "conditional",
+        "assessment": "assistance-required",
+        "status": "carrier-confirmation",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：120 × 20 × 20 cm；重量：20 kg。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "资料核对不等于协助已预约。请向实际运营方办理并确认存放、托运或上下车安排。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "大型设备需确认运输空间、承重和协助安排。不能直接按随身小件处理。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：120 × 20 × 20 cm；重量：20 kg。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "rollator",
+        "name": "Device rollator"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 121,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：121 × 20 × 20 cm；重量：20 kg。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：121 × 20 × 20 cm；重量：20 kg。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "rollator",
+        "name": "Device rollator"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 120,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "运输状态尺寸：120 × 20 × 20 cm；重量：21 kg。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n运输状态尺寸：120 × 20 × 20 cm；重量：21 kg。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "rollator",
+        "name": "Device rollator"
+      },
+      "spec": {
+        "batteryType": "none",
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "联系 12306 / 出发站预约重点旅客服务。确认车门、轮椅空间和上下车协助。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高"
+        ]
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 90,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "allowed",
+        "assessment": "conditions-met",
+        "status": "official-allowed",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "你填的尺寸、重量以及无电池状态符合这次参考的普通携带品条件。仍要配合安检和安全存放。这不代表承运方已批准本次行程。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 91,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 90,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "rail",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 130 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高"
+        ]
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 120,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "allowed",
+        "assessment": "conditions-met",
+        "status": "official-allowed",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "你填的尺寸、重量以及无电池状态符合这次参考的普通携带品条件。仍要配合安检和安全存放。这不代表承运方已批准本次行程。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 121,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 20,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "lengthCm": 120,
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": []
+      }
+    },
+    {
+      "mode": "train",
+      "device": {
+        "id": "d",
+        "type": "cane",
+        "name": "Device cane"
+      },
+      "spec": {
+        "batteryType": "none",
+        "widthCm": 20,
+        "heightCm": 20,
+        "weightKg": 21,
+        "confirmed": {
+          "batteryType": true,
+          "lengthCm": true,
+          "widthCm": true,
+          "heightCm": true,
+          "weightKg": true
+        }
+      },
+      "context": {
+        "carrier": "unspecified"
+      },
+      "expected": {
+        "eligibility": "restricted",
+        "assessment": "not-met",
+        "status": "restricted",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。"
+        ],
+        "nextSteps": [
+          "妥善收纳辅具，到场时主动说明用途并配合安全检查。"
+        ],
+        "handling": "随身携带 / 安全检查",
+        "summary": "当前资料超过普通携带品尺寸或重量条件；需向铁路确认是否适用辅具例外或另行托运。",
+        "sourceLinks": [
+          {
+            "label": "铁路旅客运输规程 · 携带品",
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "rail-domestic",
+            "title": "铁路旅客运输规程 · 携带品",
+            "operator": "中国铁路12306",
+            "modes": [
+              "rail",
+              "train"
+            ],
+            "url": "https://kyfw.12306.cn/otn/gonggao/saleTicketMeans.html?linktypeid=means5",
+            "version": "2026-06-01-domestic",
+            "publishedAt": null,
+            "effectiveAt": "2026-06-01",
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "普通携带品范围",
+                "text": "每件物品外部尺寸长、宽、高之和不超过160厘米"
+              },
+              {
+                "label": "动车组条件",
+                "text": "但乘坐动车组列车均不超过130厘米"
+              },
+              {
+                "label": "重量",
+                "text": "每件重量不超过20千克"
+              },
+              {
+                "label": "轮椅例外",
+                "text": "旅行时代步的折叠式轮椅"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n普通携带品：长宽高之和不超过 160 cm，每件重量不超过 20 kg；旅行代步所用折叠轮椅适用例外，不直接套用普通行李限额。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 310,
+        "batteryCount": 1,
+        "removable": "no",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "补充电池化学类型、每块 Wh、数量及是否可拆；固定电池与可拆电池规则不同，不能一概套用 300 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n补充电池化学类型、每块 Wh、数量及是否可拆；固定电池与可拆电池规则不同，不能一概套用 300 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量",
+          "适用于该电池安装方式及化学类型的承运方条件"
+        ]
+      }
+    },
+    {
+      "mode": "plane",
+      "device": {
+        "id": "d",
+        "type": "wheelchair",
+        "name": "Device wheelchair"
+      },
+      "spec": {
+        "batteryType": "lithium",
+        "batteryWh": 310,
+        "batteryCount": 2,
+        "removable": "no",
+        "confirmed": {
+          "batteryType": true,
+          "batteryWh": true,
+          "batteryCount": true,
+          "removable": true
+        }
+      },
+      "context": {
+        "carrier": "airchina"
+      },
+      "expected": {
+        "eligibility": "unknown",
+        "assessment": "information-needed",
+        "status": "no-rule-found",
+        "checks": [
+          "配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。",
+          "请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。",
+          "已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。",
+          "航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。",
+          "补充电池化学类型、每块 Wh、数量及是否可拆；固定电池与可拆电池规则不同，不能一概套用 300 Wh。"
+        ],
+        "nextSteps": [
+          "缺少运输状态完整长宽高或重量，请补齐后重新检查。",
+          "测量折叠后外廓，并核对车门、升降设备或货舱门的净尺寸及承重。",
+          "购买机票前向实际承运航空公司申请辅助设备运输与登机协助。"
+        ],
+        "handling": "设备托运；电池处理按承运方要求",
+        "summary": "电动轮椅 / 代步车不能作为普通随身物品进入客舱；需申请托运并确认电池和货舱装载条件。",
+        "sourceLinks": [
+          {
+            "label": "国航特殊旅客服务方案 · 辅助设备",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          },
+          {
+            "label": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx"
+          }
+        ],
+        "ruleEvidence": [
+          {
+            "id": "airchina-assistance",
+            "title": "国航特殊旅客服务方案 · 辅助设备",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "电动轮椅办理",
+                "text": "电动轮椅或电动代步工具不得带入客舱"
+              },
+              {
+                "label": "手动折叠轮椅客舱条件",
+                "text": "33*91*106CM"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          },
+          {
+            "id": "airchina-battery",
+            "title": "国航特殊旅客服务方案 · 轮椅锂电池",
+            "operator": "airchina",
+            "modes": [
+              "plane"
+            ],
+            "url": "https://m.airchina.com/ac/c/invoke/specialAssistance@pgzhcn?comeFrom=xlxx",
+            "version": "2026-10-18-import-1",
+            "publishedAt": null,
+            "effectiveAt": null,
+            "checkedAt": "2026-11-30",
+            "expiresAt": "2026-12-03",
+            "status": "verified",
+            "excerpts": [
+              {
+                "label": "单电池驱动条件",
+                "text": "其电池额定能量不得超过300Wh"
+              },
+              {
+                "label": "双电池驱动条件",
+                "text": "如果必须由两块电池驱动。则其中任何一块电池额定能量不得超过160Wh"
+              }
+            ],
+            "reviewer": "fixture",
+            "reviewNote": "fixture only",
+            "contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "pendingHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "anchorsMatch": true
+          }
+        ],
+        "evidence": "规则摘要与准备建议（非官方原文）：\n配合安检；佩戴或使用中的辅具可提前说明，必要时请工作人员人工检查。\n请填写折叠或实际运输状态的长、宽、高和重量；不能只凭设备名称判断是否装得下。\n已核对国航服务方案：电动轮椅及电动代步工具需托运。不得带入客舱。此要求仅适用所选国航范围。\n航空公司和机型未确定时，没有统一的轮椅货舱尺寸上限；请索取该机型货舱门及装载尺寸。\n补充电池化学类型、每块 Wh、数量及是否可拆；固定电池与可拆电池规则不同，不能一概套用 300 Wh。\n对照官网后，仍需承运方确认这件设备和这次行程。",
+        "missingInformation": [
+          "设备实际运输状态的长、宽、高",
+          "设备含所携部件的总重量",
+          "适用于该电池安装方式及化学类型的承运方条件"
+        ]
+      }
+    }
+  ]
+}
